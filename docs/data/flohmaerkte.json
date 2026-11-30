@@ -459,7 +459,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T16:01:23"
+    "lastChecked": "2026-11-30T16:58:24"
   },
   {
     "id": "deb22e21a70a",
@@ -484,7 +484,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T16:06:27"
+    "lastChecked": "2026-11-30T17:03:27"
   },
   {
     "id": "84397ef1cd2f",
@@ -537,7 +537,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T16:01:23"
+    "lastChecked": "2026-11-30T16:58:24"
   },
   {
     "id": "988c6f9550ec",
@@ -562,7 +562,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T16:06:27"
+    "lastChecked": "2026-11-30T17:03:27"
   },
   {
     "id": "e71f75e2ad05",
@@ -587,7 +587,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T16:32:00"
+    "lastChecked": "2026-11-30T17:29:21"
   },
   {
     "id": "72df022c8332",
@@ -633,7 +633,7 @@
     "status": "kommend",
     "veranstaltungsort": "",
     "adresse": "",
-    "beschreibung": "Dennis Durant & Soulband 16. Benefizkonzert am 20.11.2026 mehr erfahren Apfelsaft Nur so lange der Vorrat reicht. mehr erfahren Even Hands Can See Kunst von Horst W. Müller mehr erfahren Bücherbasar Jeden 1. Samstag im M...",
+    "beschreibung": "Even Hands Can See Kunstausstellung von Horst W. Müller mehr erfahren Apfelsaft Nur so lange der Vorrat reicht. mehr erfahren Bücherbasar Jeden 1. Samstag im Monat Wir verkaufen Bücher für einen guten Zweck! DIE NÄCHSTEN...",
     "quelleUrl": "https://www.lcsl.de/",
     "rawDateText": "Jeden 1. Samstag",
     "matchedKeywords": [
@@ -643,7 +643,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:46:05"
+    "lastChecked": "2026-11-30T18:47:30"
   },
   {
     "id": "df161f71f1ef",
@@ -669,7 +669,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T16:18:56"
+    "lastChecked": "2026-11-30T17:16:30"
   },
   {
     "id": "8270f623f079",
@@ -694,7 +694,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:47:12"
+    "lastChecked": "2026-11-30T18:48:37"
   },
   {
     "id": "b24080d58ee3",
@@ -749,7 +749,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:38:42"
+    "lastChecked": "2026-11-30T18:39:38"
   },
   {
     "id": "4cef38bdd4ff",
@@ -774,7 +774,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T16:32:00"
+    "lastChecked": "2026-11-30T17:29:21"
   },
   {
     "id": "e1243966a219",
@@ -800,7 +800,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T16:18:56"
+    "lastChecked": "2026-11-30T17:16:30"
   },
   {
     "id": "de5df3a32e6f",
@@ -817,7 +817,7 @@
     "status": "kommend",
     "veranstaltungsort": "",
     "adresse": "",
-    "beschreibung": "Dennis Durant & Soulband 16. Benefizkonzert am 20.11.2026 mehr erfahren Apfelsaft Nur so lange der Vorrat reicht. mehr erfahren Even Hands Can See Kunst von Horst W. Müller mehr erfahren Bücherbasar Jeden 1. Samstag im M...",
+    "beschreibung": "Even Hands Can See Kunstausstellung von Horst W. Müller mehr erfahren Apfelsaft Nur so lange der Vorrat reicht. mehr erfahren Bücherbasar Jeden 1. Samstag im Monat Wir verkaufen Bücher für einen guten Zweck! DIE NÄCHSTEN...",
     "quelleUrl": "https://www.lcsl.de/",
     "rawDateText": "Jeden 1. Samstag",
     "matchedKeywords": [
@@ -827,7 +827,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:46:05"
+    "lastChecked": "2026-11-30T18:47:30"
   },
   {
     "id": "76cc0af4f482",
@@ -853,7 +853,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:46:55"
+    "lastChecked": "2026-11-30T18:48:17"
   },
   {
     "id": "5e9dc3099a62",
@@ -878,7 +878,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:00:15"
+    "lastChecked": "2026-11-30T17:58:01"
   },
   {
     "id": "4c3c9cac6659",
@@ -906,7 +906,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:38:42"
+    "lastChecked": "2026-11-30T18:39:38"
   },
   {
     "id": "be96df408bcc",
@@ -931,7 +931,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:55:05"
+    "lastChecked": "2026-11-30T18:57:26"
   },
   {
     "id": "addfffa4ec05",
@@ -984,7 +984,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:16:29"
+    "lastChecked": "2026-11-30T18:15:09"
   },
   {
     "id": "41829668ca33",
@@ -1001,7 +1001,7 @@
     "status": "kommend",
     "veranstaltungsort": "",
     "adresse": "",
-    "beschreibung": "Dennis Durant & Soulband 16. Benefizkonzert am 20.11.2026 mehr erfahren Apfelsaft Nur so lange der Vorrat reicht. mehr erfahren Even Hands Can See Kunst von Horst W. Müller mehr erfahren Bücherbasar Jeden 1. Samstag im M...",
+    "beschreibung": "Even Hands Can See Kunstausstellung von Horst W. Müller mehr erfahren Apfelsaft Nur so lange der Vorrat reicht. mehr erfahren Bücherbasar Jeden 1. Samstag im Monat Wir verkaufen Bücher für einen guten Zweck! DIE NÄCHSTEN...",
     "quelleUrl": "https://www.lcsl.de/",
     "rawDateText": "Jeden 1. Samstag",
     "matchedKeywords": [
@@ -1011,7 +1011,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:46:05"
+    "lastChecked": "2026-11-30T18:47:30"
   },
   {
     "id": "3d80f0d9f172",
@@ -1036,7 +1036,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T16:32:00"
+    "lastChecked": "2026-11-30T17:29:21"
   },
   {
     "id": "03af7d66b6d9",
@@ -1064,7 +1064,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:38:42"
+    "lastChecked": "2026-11-30T18:39:38"
   },
   {
     "id": "de0c24dbf913",
@@ -1081,7 +1081,7 @@
     "status": "kommend",
     "veranstaltungsort": "",
     "adresse": "",
-    "beschreibung": "Dennis Durant & Soulband 16. Benefizkonzert am 20.11.2026 mehr erfahren Apfelsaft Nur so lange der Vorrat reicht. mehr erfahren Even Hands Can See Kunst von Horst W. Müller mehr erfahren Bücherbasar Jeden 1. Samstag im M...",
+    "beschreibung": "Even Hands Can See Kunstausstellung von Horst W. Müller mehr erfahren Apfelsaft Nur so lange der Vorrat reicht. mehr erfahren Bücherbasar Jeden 1. Samstag im Monat Wir verkaufen Bücher für einen guten Zweck! DIE NÄCHSTEN...",
     "quelleUrl": "https://www.lcsl.de/",
     "rawDateText": "Jeden 1. Samstag",
     "matchedKeywords": [
@@ -1091,7 +1091,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:46:05"
+    "lastChecked": "2026-11-30T18:47:30"
   },
   {
     "id": "6d6adcd11bc5",
@@ -1116,7 +1116,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T16:14:55"
+    "lastChecked": "2026-11-30T17:12:12"
   },
   {
     "id": "5e5dc9d52af0",
@@ -1141,7 +1141,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T16:15:50"
+    "lastChecked": "2026-11-30T17:13:11"
   },
   {
     "id": "1a9e8c2a1cc2",
@@ -1169,7 +1169,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:38:42"
+    "lastChecked": "2026-11-30T18:39:38"
   },
   {
     "id": "166cc8eea9d9",
@@ -1195,7 +1195,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:16:29"
+    "lastChecked": "2026-11-30T18:15:09"
   },
   {
     "id": "748675709846",
@@ -1221,7 +1221,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-23T17:16:29"
+    "lastChecked": "2026-11-30T18:15:09"
   },
   {
     "id": "a53da81866b0",

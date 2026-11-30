@@ -9637,10 +9637,7 @@
       ],
       "enabledPaths": [
         "/",
-        "/veranstaltungen",
-        "/termine",
-        "/aktivitaeten",
-        "/projekte"
+        "/aktivitaeten"
       ],
       "excludePaths": [
         "/impressum",
@@ -9662,12 +9659,7 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (clubId Bayern-Süd).",
-      "pfad404Count": {
-        "/veranstaltungen": 1,
-        "/termine": 1,
-        "/projekte": 1
-      }
+      "notesInternal": "Aus Clubfinder ermittelt (clubId Bayern-Süd)."
     },
     {
       "slug": "freyung-grafenau",
@@ -10819,7 +10811,10 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (clubId Bayern-Süd)."
+      "notesInternal": "Aus Clubfinder ermittelt (clubId Bayern-Süd).",
+      "pfad404Count": {
+        "/aktivitaeten": 1
+      }
     },
     {
       "slug": "kaufbeuren",
@@ -13786,8 +13781,7 @@
       ],
       "enabledPaths": [
         "/",
-        "/termine",
-        "/projekte"
+        "/termine"
       ],
       "excludePaths": [
         "/impressum",
@@ -13809,10 +13803,7 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (clubId Bayern-Süd). | URL migriert 2026-09-21 auf lions.de (alt: https://www.lions-oberallgaeu.de, tot; via Health-Check bestaetigt).",
-      "pfad404Count": {
-        "/projekte": 1
-      }
+      "notesInternal": "Aus Clubfinder ermittelt (clubId Bayern-Süd). | URL migriert 2026-09-21 auf lions.de (alt: https://www.lions-oberallgaeu.de, tot; via Health-Check bestaetigt)."
     },
     {
       "slug": "obernburg-am-main",
@@ -25128,7 +25119,13 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Rheinland-Nord).",
-      "totLaeufe": 2
+      "totLaeufe": 2,
+      "pfad404Count": {
+        "/veranstaltungen": 1,
+        "/termine": 1,
+        "/aktivitaeten": 1,
+        "/projekte": 1
+      }
     },
     {
       "slug": "duisburg-hamborn",
@@ -28028,8 +28025,7 @@
         "/termine"
       ],
       "enabledPaths": [
-        "/",
-        "/veranstaltungen"
+        "/"
       ],
       "excludePaths": [
         "/impressum",
@@ -28051,10 +28047,7 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Mitte-Nord).",
-      "pfad404Count": {
-        "/veranstaltungen": 1
-      }
+      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Mitte-Nord)."
     },
     {
       "slug": "frankfurt-eschenheimer-turm",
@@ -31022,7 +31015,10 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Nord)."
+      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Nord).",
+      "pfad404Count": {
+        "/aktivitaeten": 1
+      }
     },
     {
       "slug": "hamburg-alster",
@@ -35228,7 +35224,6 @@
       "enabledPaths": [
         "/",
         "/termine",
-        "/projekte",
         "/aktuell",
         "/home"
       ],
@@ -35252,10 +35247,7 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Mitte-Nord).",
-      "pfad404Count": {
-        "/projekte": 1
-      }
+      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Mitte-Nord)."
     },
     {
       "slug": "kassel-kurhessen",
@@ -38959,7 +38951,6 @@
       ],
       "enabledPaths": [
         "/",
-        "/veranstaltungen",
         "/aktivitaeten"
       ],
       "excludePaths": [
@@ -38982,10 +38973,7 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Nord).",
-      "pfad404Count": {
-        "/veranstaltungen": 1
-      }
+      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Nord)."
     },
     {
       "slug": "luebeck-trave",
@@ -40661,11 +40649,7 @@
         "/termine"
       ],
       "enabledPaths": [
-        "/",
-        "/veranstaltungen",
-        "/termine",
-        "/aktivitaeten",
-        "/projekte"
+        "/"
       ],
       "excludePaths": [
         "/impressum",
@@ -40688,13 +40672,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Ost-Mitte).",
-      "totLaeufe": 2,
-      "pfad404Count": {
-        "/veranstaltungen": 1,
-        "/termine": 1,
-        "/aktivitaeten": 1,
-        "/projekte": 1
-      }
+      "totLaeufe": 2
     },
     {
       "slug": "merzig-saar",
@@ -48359,7 +48337,13 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Ost-Mitte).",
-      "totLaeufe": 2
+      "totLaeufe": 2,
+      "pfad404Count": {
+        "/veranstaltungen": 1,
+        "/termine": 1,
+        "/aktivitaeten": 1,
+        "/projekte": 1
+      }
     },
     {
       "slug": "sorpesee",

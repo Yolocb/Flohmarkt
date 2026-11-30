@@ -156,6 +156,19 @@
     "id": "bd631da2cec0"
   },
   {
+    "clubName": "Lions Club München-Pullach",
+    "ort": "München-Pullach",
+    "districtName": "Bayern-Süd",
+    "eventType": "flohmarkt",
+    "datumStart": "",
+    "titel": "Flohmarkt in München-Pullach",
+    "beschreibung": "Adventskalender Unser Kalender 2026 wurde wieder von Peter Gaymann gestaltet. Die Gewinnzahlen werden ab 1.12. veröffentlicht. Wir drücken die Daumen. Weiterlesen Christkindlmarkt Lions Club München-Pullach verkauft selb...",
+    "quelleUrl": "https://muenchen-pullach.lions.de/",
+    "confidenceScore": 0.75,
+    "reviewGrund": "kein Datum erkannt",
+    "id": "bcc8a79ccaaf"
+  },
+  {
     "clubName": "Lions Club Nürnberg-Franken",
     "ort": "Nürnberg-Franken",
     "districtName": "Bayern-Nord",
@@ -773,6 +786,32 @@
     "eventType": "basar",
     "datumStart": "",
     "titel": "Basar in Waginger See",
+    "beschreibung": "Sri Lanka Basar 2026 Wow was für ein toller Erfolg! Da stimmte wirklich alles! Weiterlesen …",
+    "quelleUrl": "https://www.lions-wagingersee.de/aktivitaeten",
+    "confidenceScore": 0.5,
+    "reviewGrund": "kein Datum erkannt; Konfidenz 0.5 < 0.6",
+    "id": "fdd5982e3a23"
+  },
+  {
+    "clubName": "Lions Club Waginger See",
+    "ort": "Waginger See",
+    "districtName": "Bayern-Süd",
+    "eventType": "basar",
+    "datumStart": "",
+    "titel": "Basar in Waginger See",
+    "beschreibung": "Sri Lanka Basar 2026",
+    "quelleUrl": "https://www.lions-wagingersee.de/aktivitaeten",
+    "confidenceScore": 0.5,
+    "reviewGrund": "kein Datum erkannt; Konfidenz 0.5 < 0.6",
+    "id": "fdd5982e3a23"
+  },
+  {
+    "clubName": "Lions Club Waginger See",
+    "ort": "Waginger See",
+    "districtName": "Bayern-Süd",
+    "eventType": "basar",
+    "datumStart": "",
+    "titel": "Basar in Waginger See",
     "beschreibung": "Oktober 2026 MI 14.10. Clubsitzung im Landhaus Tanner Vortrag: Roland Grassl - Piratenbande - St. Josefsheim Traunstein November 2026 MI 11.11. Clubsitzung im Landhaus Tanner SO 22.11. Sri Lanka Hilfe Adventsbasar Verkau...",
     "quelleUrl": "https://www.lions-wagingersee.de/jahresprogramm.html",
     "confidenceScore": 0.5,
@@ -804,5 +843,18 @@
     "confidenceScore": 0.5,
     "reviewGrund": "kein Datum erkannt; Konfidenz 0.5 < 0.6",
     "id": "fdd5982e3a23"
+  },
+  {
+    "clubName": "Lions Club Höxter-Corvey",
+    "ort": "Höxter-Corvey",
+    "districtName": "Westfalen-Lippe",
+    "eventType": "basar",
+    "datumStart": "",
+    "titel": "Basar in Höxter-Corvey",
+    "beschreibung": "Kleiderbasar-Benefizaktion 2026",
+    "quelleUrl": "https://www.lc-hoexter-corvey.de/",
+    "confidenceScore": 0.5,
+    "reviewGrund": "kein Datum erkannt; Konfidenz 0.5 < 0.6",
+    "id": "f193cd10d596"
   }
 ]
