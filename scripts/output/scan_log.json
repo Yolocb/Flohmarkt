@@ -1,10 +1,10 @@
 {
-  "startzeit": "2026-11-30T16:57:50",
-  "endzeit": "2026-11-30T18:58:01",
-  "clubsGescannt": 1112,
-  "clubsMitFehler": 130,
-  "eventsSicher": 48,
-  "eventsReview": 5128,
+  "startzeit": "2026-12-07T17:03:19",
+  "endzeit": "2026-12-07T18:58:56",
+  "clubsGescannt": 1039,
+  "clubsMitFehler": 48,
+  "eventsSicher": 45,
+  "eventsReview": 5086,
   "clubDetails": [
     {
       "slug": "heilbronn",
@@ -213,14 +213,14 @@
           "url": "https://lions-freiburg.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 8
+          "treffer": 0
         }
       ],
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 7,
-      "eventsReview": 1
+      "eventsSicher": 0,
+      "eventsReview": 0
     },
     {
       "slug": "augsburg",
@@ -284,40 +284,40 @@
           "treffer": 1
         },
         {
-          "url": "https://lions-wuerzburg.de/veranstaltungen-termine/details/herrenclubabend-2.html",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
-        },
-        {
           "url": "https://lions-wuerzburg.de/veranstaltungen-termine/details/70-jahre-clubbestehen.html",
           "httpStatus": 200,
           "error": null,
           "treffer": 1
         },
         {
-          "url": "https://lions-wuerzburg.de/veranstaltungen-termine/details/herrenclubabend.html",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
+          "url": "https://lions-wuerzburg.de/veranstaltungen-termine/details/mitgliederversammlung-4.html",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 1
         },
         {
-          "url": "https://lions-wuerzburg.de/veranstaltungen-termine/details/distriktkonzert.html",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
+          "url": "https://lions-wuerzburg.de/veranstaltungen-termine/details/Weihnachtsfeier245.html",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 1
         },
         {
-          "url": "https://lions-wuerzburg.de/veranstaltungen-termine/details/vortrag-langzeit-batteriespeicher.html",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
+          "url": "https://lions-wuerzburg.de/veranstaltungen-termine/details/clubabend-und-einfuehrung-in-das-neue-kommunikations-tool-des-lc-wuerzburg.html",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 1
+        },
+        {
+          "url": "https://lions-wuerzburg.de/veranstaltungen-termine/details/Macher.html",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 1
         }
       ],
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 4,
+      "eventsSicher": 8,
       "eventsReview": 3
     },
     {
@@ -408,13 +408,13 @@
           "url": "https://lionsclub-ulm.de/index.php/lions-hilfswerk-e-v/veranstaltungen",
           "httpStatus": 200,
           "error": null,
-          "treffer": 31
+          "treffer": 36
         },
         {
           "url": "https://lionsclub-ulm.de/index.php/veranstaltungen",
           "httpStatus": 200,
           "error": null,
-          "treffer": 31
+          "treffer": 36
         },
         {
           "url": "https://lionsclub-ulm.de/index.php/clubtermine",
@@ -433,7 +433,7 @@
         "/": false,
         "/veranstaltungen": false
       },
-      "eventsSicher": 56,
+      "eventsSicher": 66,
       "eventsReview": 6
     },
     {
@@ -733,7 +733,7 @@
           "url": "https://www.lions-club-baden-baden-lichtentaler-allee.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 15
+          "treffer": 11
         },
         {
           "url": "https://www.lions-club-baden-baden-lichtentaler-allee.de/aktivitaeten",
@@ -746,13 +746,13 @@
         "/": false,
         "/aktivitaeten": false
       },
-      "eventsSicher": 14,
+      "eventsSicher": 10,
       "eventsReview": 1
     },
     {
       "slug": "balingen",
       "clubName": "Lions Club Balingen",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "seiten": [
         {
           "url": "https://www.lionsclub-balingen.de/",
@@ -804,7 +804,7 @@
           "url": "https://www.lions-biberach.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 4
+          "treffer": 5
         },
         {
           "url": "https://www.lions-biberach.de/aktuelles",
@@ -816,7 +816,7 @@
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 3,
+      "eventsSicher": 4,
       "eventsReview": 1
     },
     {
@@ -1114,14 +1114,14 @@
           "url": "https://www.lionsclub-buehl.de/veranstaltungen-2021-2022/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 5
+          "treffer": 6
         }
       ],
       "pfad404": {
         "/": false,
         "/veranstaltungen": false
       },
-      "eventsSicher": 3,
+      "eventsSicher": 4,
       "eventsReview": 5
     },
     {
@@ -1176,6 +1176,12 @@
       "seiten": [
         {
           "url": "http://www.lc-donau-neckar.de/",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 0
+        },
+        {
+          "url": "http://www.lc-donau-neckar.de/adventskalender-2026/aktuelles/",
           "httpStatus": 200,
           "error": null,
           "treffer": 0
@@ -1252,13 +1258,13 @@
           "url": "https://www.lions-dreisamtal.de/aktuelles/activities/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 6
+          "treffer": 7
         },
         {
           "url": "https://www.lions-dreisamtal.de/aktuelles/presse/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 6
+          "treffer": 7
         },
         {
           "url": "https://www.lions-dreisamtal.de/aktuelles/presse/presseschau-archiv-bis-2015/",
@@ -1270,7 +1276,7 @@
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 10,
+      "eventsSicher": 12,
       "eventsReview": 2
     },
     {
@@ -1781,21 +1787,21 @@
           "url": "https://freiburg-aurora.lions.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 8
+          "treffer": 0
         },
         {
           "url": "https://freiburg-aurora.lions.de/home",
           "httpStatus": 200,
           "error": null,
-          "treffer": 8
+          "treffer": 0
         }
       ],
       "pfad404": {
         "/": false,
         "/home": false
       },
-      "eventsSicher": 14,
-      "eventsReview": 2
+      "eventsSicher": 0,
+      "eventsReview": 0
     },
     {
       "slug": "freiburg-munzingen",
@@ -1852,7 +1858,7 @@
           "url": "https://www.lions-freiburg-oberlinden.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 2
+          "treffer": 4
         },
         {
           "url": "https://www.lions-freiburg-oberlinden.de/veranstaltungen",
@@ -1866,7 +1872,7 @@
         "/veranstaltungen": false
       },
       "eventsSicher": 0,
-      "eventsReview": 2
+      "eventsReview": 4
     },
     {
       "slug": "freudenstadt",
@@ -1901,24 +1907,6 @@
           "url": "https://www.lc-geislingen.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "giengen-heidenheim",
-      "clubName": "Lions Club Giengen-Heidenheim",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-clubs.de/giengen-heidenheim/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-clubs.de', port=443): Max retries exceeded with url: /giengen-heidenheim/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.lions-clubs.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
           "treffer": 0
         }
       ],
@@ -2021,24 +2009,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "heidelberg-campus",
-      "clubName": "Lions Club Heidelberg Campus",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-campus.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "heidelberg-mittlere-bergstrasse",
       "clubName": "Lions Club Heidelberg Mittlere Bergstrasse",
       "urlStatus": "verified",
@@ -2097,24 +2067,6 @@
         "/": false,
         "/termine": false,
         "/projekte": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "heidelberg-palatina",
-      "clubName": "Lions Club Heidelberg-Palatina",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lc-hdp.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -2419,7 +2371,7 @@
     {
       "slug": "hohenloher-land",
       "clubName": "Lions Club Hohenloher Land",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "seiten": [
         {
           "url": "https://www.lc-hohenloherland.de/",
@@ -2489,7 +2441,7 @@
           "url": "http://www.lions-horb-sulz.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 0
+          "treffer": 2
         },
         {
           "url": "http://www.lions-horb-sulz.de/veranstaltungen",
@@ -2523,7 +2475,7 @@
         "/aktivitaeten": false,
         "/projekte": false
       },
-      "eventsSicher": 0,
+      "eventsSicher": 2,
       "eventsReview": 0
     },
     {
@@ -2536,6 +2488,12 @@
           "httpStatus": 200,
           "error": null,
           "treffer": 6
+        },
+        {
+          "url": "https://www.lcjk.de/förderverein/lions-programme/",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 0
         },
         {
           "url": "https://www.lcjk.de/f%C3%B6rderverein/lions-programme/",
@@ -2906,7 +2864,7 @@
           "url": "https://kraichgau.lions.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 7
+          "treffer": 0
         },
         {
           "url": "https://kraichgau.lions.de/termine",
@@ -2930,7 +2888,7 @@
           "url": "https://kraichgau.lions.de/home",
           "httpStatus": 200,
           "error": null,
-          "treffer": 7
+          "treffer": 0
         }
       ],
       "pfad404": {
@@ -2940,8 +2898,8 @@
         "/aktuell": false,
         "/home": false
       },
-      "eventsSicher": 10,
-      "eventsReview": 12
+      "eventsSicher": 2,
+      "eventsReview": 6
     },
     {
       "slug": "lahr-schwarzwald",
@@ -3039,13 +2997,13 @@
           "url": "https://www.lions-leonberg.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 10
+          "treffer": 9
         }
       ],
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 9,
+      "eventsSicher": 8,
       "eventsReview": 1
     },
     {
@@ -3402,8 +3360,8 @@
         },
         {
           "url": "https://www.lions-mrn.de/aktivitaeten",
-          "httpStatus": 200,
-          "error": null,
+          "httpStatus": null,
+          "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
           "treffer": 0
         }
       ],
@@ -3664,19 +3622,19 @@
           "url": "https://www.lions-neckarsulm.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 12
+          "treffer": 14
         },
         {
           "url": "https://www.lions-neckarsulm.de/Events.html",
           "httpStatus": 200,
           "error": null,
-          "treffer": 25
+          "treffer": 27
         }
       ],
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 20,
+      "eventsSicher": 24,
       "eventsReview": 17
     },
     {
@@ -3788,7 +3746,7 @@
     {
       "slug": "ostalb-ipf",
       "clubName": "Lions Club Ostalb-Ipf",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "seiten": [
         {
           "url": "https://www.lions-ostalb-ipf.de/",
@@ -4285,31 +4243,31 @@
           "url": "https://www.lions-club-stockach.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 1
+          "treffer": 0
         },
         {
           "url": "https://www.lions-club-stockach.de/veranstaltungen",
           "httpStatus": 200,
           "error": null,
-          "treffer": 1
+          "treffer": 0
         },
         {
           "url": "https://www.lions-club-stockach.de/termine",
           "httpStatus": 200,
           "error": null,
-          "treffer": 1
+          "treffer": 0
         },
         {
           "url": "https://www.lions-club-stockach.de/aktivitaeten",
           "httpStatus": 200,
           "error": null,
-          "treffer": 1
+          "treffer": 0
         },
         {
           "url": "https://www.lions-club-stockach.de/projekte",
           "httpStatus": 200,
           "error": null,
-          "treffer": 1
+          "treffer": 0
         },
         {
           "url": "https://www.lions-club-stockach.de/jahresprogramm.html",
@@ -4325,7 +4283,7 @@
         "/aktivitaeten": false,
         "/projekte": false
       },
-      "eventsSicher": 5,
+      "eventsSicher": 0,
       "eventsReview": 5
     },
     {
@@ -4469,7 +4427,7 @@
           "url": "https://stuttgart-city.lions.de/aktuelle-veranstaltungen...",
           "httpStatus": 200,
           "error": null,
-          "treffer": 28
+          "treffer": 27
         },
         {
           "url": "https://stuttgart-city.lions.de/veranstaltungen-im-lions-jahr-2022/23",
@@ -4497,7 +4455,7 @@
         "/aktuell": false,
         "/home": false
       },
-      "eventsSicher": 31,
+      "eventsSicher": 30,
       "eventsReview": 11
     },
     {
@@ -4736,24 +4694,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "tuttlingen",
-      "clubName": "Lions Club Tuttlingen",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.tuttlingen.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.tuttlingen.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.tuttlingen.lions.de', port=443): Failed to resolve 'www.tuttlingen.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "tuebingen",
       "clubName": "Lions Club Tübingen",
       "urlStatus": "verified",
@@ -4898,24 +4838,6 @@
           "url": "http://www.lionsclub-villingen.de/aktuelles/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "villingen-schwenningen-mitte",
-      "clubName": "Lions Club Villingen-Schwenningen Mitte",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lc-vs-mitte.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.lc-vs-mitte.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lc-vs-mitte.de', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
           "treffer": 0
         }
       ],
@@ -5384,24 +5306,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "aischgrund",
-      "clubName": "Lions Club Aischgrund",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lc-aischgrund.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "altdorf-bei-nuernberg",
       "clubName": "Lions Club Altdorf bei Nürnberg",
       "urlStatus": "verified",
@@ -5561,7 +5465,7 @@
           "url": "https://www.lionsclub-am-tegernsee.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 2
+          "treffer": 8
         },
         {
           "url": "https://www.lionsclub-am-tegernsee.de/termine",
@@ -5575,7 +5479,7 @@
         "/termine": false
       },
       "eventsSicher": 0,
-      "eventsReview": 2
+      "eventsReview": 8
     },
     {
       "slug": "amberg",
@@ -5706,8 +5610,8 @@
         },
         {
           "url": "https://www.lions-club-aschaffenburg.de/projekte",
-          "httpStatus": 200,
-          "error": null,
+          "httpStatus": null,
+          "error": "SSL-Fallback: ConnectionError",
           "treffer": 0
         }
       ],
@@ -5889,24 +5793,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "augsburg-raetia",
-      "clubName": "Lions Club Augsburg-Raetia",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-raetia.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "bad-aibling-mangfalltal",
       "clubName": "Lions Club Bad Aibling-Mangfalltal",
       "urlStatus": "verified",
@@ -6026,24 +5912,6 @@
         "/termine": false,
         "/aktivitaeten": false,
         "/projekte": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "bad-neustadt",
-      "clubName": "Lions Club Bad Neustadt",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-bad-neustadt.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-bad-neustadt.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lions-bad-neustadt.de', port=443): Failed to resolve 'www.lions-bad-neustadt.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -6236,7 +6104,7 @@
           "url": "http://lc-bayreuth-kulmbach.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 2
+          "treffer": 11
         },
         {
           "url": "http://lc-bayreuth-kulmbach.de/termine",
@@ -6256,26 +6124,8 @@
         "/termine": false,
         "/projekte": false
       },
-      "eventsSicher": 9,
+      "eventsSicher": 18,
       "eventsReview": 5
-    },
-    {
-      "slug": "bayreuth-thiergarten",
-      "clubName": "Lions Club Bayreuth-Thiergarten",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.bayreuth-thiergarten.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.bayreuth-thiergarten.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.bayreuth-thiergarten.lions.de', port=443): Failed to resolve 'www.bayreuth-thiergarten.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "beilngries",
@@ -6403,7 +6253,7 @@
     {
       "slug": "chiemsee-westufer",
       "clubName": "Lions Club Chiemsee-Westufer",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "seiten": [
         {
           "url": "https://Lions-club-chiemsee.de/",
@@ -6643,12 +6493,6 @@
           "httpStatus": 200,
           "error": null,
           "treffer": 0
-        },
-        {
-          "url": "https://dingolfing-landau.lions.de/christkindlmarkt-landau",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 5
         }
       ],
       "pfad404": {
@@ -6658,8 +6502,8 @@
         "/aktuell": false,
         "/home": false
       },
-      "eventsSicher": 4,
-      "eventsReview": 1
+      "eventsSicher": 0,
+      "eventsReview": 0
     },
     {
       "slug": "dinkelsbuehl",
@@ -6694,7 +6538,7 @@
           "url": "https://www.lions-eching.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 2
+          "treffer": 3
         },
         {
           "url": "https://www.lions-eching.de/termine",
@@ -6708,7 +6552,7 @@
         "/termine": false
       },
       "eventsSicher": 0,
-      "eventsReview": 5
+      "eventsReview": 6
     },
     {
       "slug": "eichstaett",
@@ -6843,6 +6687,12 @@
           "treffer": 0
         },
         {
+          "url": "https://erlangen-hugenottenstadt.lions.de/aktuelles",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 0
+        },
+        {
           "url": "https://erlangen-hugenottenstadt.lions.de/weihnachtsmarkt-2023",
           "httpStatus": 200,
           "error": null,
@@ -6962,36 +6812,15 @@
           "treffer": 0
         },
         {
-          "url": "https://www.lionsclub-fsl.com/veranstaltungen",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
-        },
-        {
-          "url": "https://www.lionsclub-fsl.com/termine",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
-        },
-        {
           "url": "https://www.lionsclub-fsl.com/aktivitaeten",
           "httpStatus": 200,
           "error": null,
-          "treffer": 0
-        },
-        {
-          "url": "https://www.lionsclub-fsl.com/projekte",
-          "httpStatus": null,
-          "error": "HTTP 404",
           "treffer": 0
         }
       ],
       "pfad404": {
         "/": false,
-        "/veranstaltungen": true,
-        "/termine": true,
-        "/aktivitaeten": false,
-        "/projekte": true
+        "/aktivitaeten": false
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -7216,24 +7045,6 @@
         "/projekte": false,
         "/aktuell": false,
         "/home": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "fuessen-allgaeu",
-      "clubName": "Lions Club Füssen Allgäu",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-fuessen.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -7475,13 +7286,13 @@
           "url": "https://www.lions-club-guenzburg.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 10
+          "treffer": 11
         }
       ],
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 7,
+      "eventsSicher": 8,
       "eventsReview": 3
     },
     {
@@ -7601,7 +7412,7 @@
           "url": "https://www.Lions-Club-Hersbruck.de/lions/aktuelles/index.php",
           "httpStatus": 200,
           "error": null,
-          "treffer": 3
+          "treffer": 4
         },
         {
           "url": "https://www.Lions-Club-Hersbruck.de/lions/veranstaltungen/index.php",
@@ -7613,26 +7424,8 @@
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 5,
+      "eventsSicher": 6,
       "eventsReview": 8
-    },
-    {
-      "slug": "herzogenaurach",
-      "clubName": "Lions Club Herzogenaurach",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.Lions-Club-Herzogenaurach.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-club-herzogenaurach.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lions-club-herzogenaurach.de', port=443): Failed to resolve 'www.lions-club-herzogenaurach.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "hochfranken",
@@ -7808,14 +7601,14 @@
         },
         {
           "url": "https://www.lions-hohe-schule.de/aktivitaeten",
-          "httpStatus": null,
-          "error": "HTTP 404",
+          "httpStatus": 200,
+          "error": null,
           "treffer": 0
         }
       ],
       "pfad404": {
         "/": false,
-        "/aktivitaeten": true
+        "/aktivitaeten": false
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -8300,8 +8093,8 @@
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 1,
-      "eventsReview": 2
+      "eventsSicher": 0,
+      "eventsReview": 3
     },
     {
       "slug": "lichtenfels",
@@ -8623,45 +8416,9 @@
       "eventsReview": 0
     },
     {
-      "slug": "murnau-staffelsee",
-      "clubName": "Lions Club Murnau-Staffelsee",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lionsclub-murnau.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "muenchen",
-      "clubName": "Lions Club München",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-club-münchen.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "muenchen-bergblick",
       "clubName": "Lions Club München Bergblick",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "seiten": [
         {
           "url": "https://www.instagram.com/lionsclubmuenchenbergblick?igsh=dDEzdWM3dnhzZmJ4/",
@@ -8823,24 +8580,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "muenchen-cuvilli-s",
-      "clubName": "Lions Club München-Cuvilliés",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lc-cuvillies.org/",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": true
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "muenchen-friedensengel",
       "clubName": "Lions Club München-Friedensengel",
       "urlStatus": "verified",
@@ -8980,24 +8719,6 @@
       "eventsReview": 2
     },
     {
-      "slug": "muenchen-isartal",
-      "clubName": "Lions Club München-Isartal",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lc-muenchen-isartal.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "muenchen-karl-valentin",
       "clubName": "Lions Club München-Karl Valentin",
       "urlStatus": "verified",
@@ -9092,24 +8813,6 @@
       "eventsReview": 1
     },
     {
-      "slug": "muenchen-marienplatz",
-      "clubName": "Lions Club München-Marienplatz",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.LCMuenchen-Marienplatz.de/",
-          "httpStatus": null,
-          "error": "HTTP 403",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "muenchen-metropolitan",
       "clubName": "Lions Club München-Metropolitan",
       "urlStatus": "verified",
@@ -9195,24 +8898,6 @@
       },
       "eventsSicher": 19,
       "eventsReview": 2
-    },
-    {
-      "slug": "muenchen-opera",
-      "clubName": "Lions Club München-Opera",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.muenchen-opera.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.muenchen-opera.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.muenchen-opera.lions.de', port=443): Failed to resolve 'www.muenchen-opera.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "muenchen-pullach",
@@ -9670,13 +9355,13 @@
           "url": "https://nuernberg-franken.lions.de/projekte",
           "httpStatus": 200,
           "error": null,
-          "treffer": 4
+          "treffer": 6
         },
         {
           "url": "https://nuernberg-franken.lions.de/aktuell",
           "httpStatus": 200,
           "error": null,
-          "treffer": 13
+          "treffer": 11
         },
         {
           "url": "https://nuernberg-franken.lions.de/home",
@@ -9698,26 +9383,8 @@
         "/aktuell": false,
         "/home": false
       },
-      "eventsSicher": 14,
-      "eventsReview": 18
-    },
-    {
-      "slug": "nuernberg-kaiserburg",
-      "clubName": "Lions Club Nürnberg-Kaiserburg",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.LCKaiserburg.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
+      "eventsSicher": 12,
+      "eventsReview": 20
     },
     {
       "slug": "nuernberg-metropol-inklusion",
@@ -9865,12 +9532,6 @@
           "treffer": 0
         },
         {
-          "url": "https://oberallgaeu.lions.de/projekte",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
-        },
-        {
           "url": "https://oberallgaeu.lions.de/aktuell",
           "httpStatus": 200,
           "error": null,
@@ -9879,8 +9540,7 @@
       ],
       "pfad404": {
         "/": false,
-        "/termine": false,
-        "/projekte": true
+        "/termine": false
       },
       "eventsSicher": 4,
       "eventsReview": 6
@@ -10164,6 +9824,12 @@
       "seiten": [
         {
           "url": "https://www.lionsclub-rothenburg.de/",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 0
+        },
+        {
+          "url": "https://www.lionsclub-rothenburg.de/Web/2026/11/30/weihnachtsmarkt-uffenheim-2026/",
           "httpStatus": 200,
           "error": null,
           "treffer": 0
@@ -10470,24 +10136,6 @@
         "/termine": false,
         "/aktivitaeten": false,
         "/projekte": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "starnberg",
-      "clubName": "Lions Club Starnberg",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.starnberg.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.starnberg.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.starnberg.lions.de', port=443): Failed to resolve 'www.starnberg.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -11238,24 +10886,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "aachen-dreilaendereck",
-      "clubName": "Lions Club Aachen-Dreiländereck",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-dreilaendereck.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-dreilaendereck.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lions-dreilaendereck.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "aachen-kaiserpfalz",
       "clubName": "Lions Club Aachen-Kaiserpfalz",
       "urlStatus": "verified",
@@ -11379,24 +11009,6 @@
         "/": false,
         "/termine": false,
         "/projekte": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "altenburg",
-      "clubName": "Lions Club Altenburg",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-altenburg.de/",
-          "httpStatus": null,
-          "error": "HTTP 403",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -11534,7 +11146,7 @@
           "url": "https://lions-alzey.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 8
+          "treffer": 2
         },
         {
           "url": "https://lions-alzey.de/aktivitaeten",
@@ -11560,8 +11172,8 @@
         "/aktivitaeten": false,
         "/projekte": false
       },
-      "eventsSicher": 10,
-      "eventsReview": 11
+      "eventsSicher": 2,
+      "eventsReview": 13
     },
     {
       "slug": "ammerland",
@@ -11808,42 +11420,24 @@
           "url": "https://www.lionsclub-attendorn.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 44
+          "treffer": 48
         }
       ],
       "pfad404": {
         "/": false
       },
       "eventsSicher": 14,
-      "eventsReview": 30
+      "eventsReview": 34
     },
     {
       "slug": "aurich-frisia-orientalis",
       "clubName": "Lions Club Aurich -Frisia Orientalis",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "seiten": [
         {
           "url": "https://www.lions-frisia-orientalis.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "bad-arolsen",
-      "clubName": "Lions Club Bad Arolsen",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-club-bad-arolsen.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
           "treffer": 0
         }
       ],
@@ -11894,24 +11488,6 @@
       },
       "eventsSicher": 4,
       "eventsReview": 1
-    },
-    {
-      "slug": "bad-duerkheim",
-      "clubName": "Lions Club Bad Dürkheim",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lionsclub-badduerkheim.de/",
-          "httpStatus": null,
-          "error": "TooManyRedirects: Exceeded 30 redirects.",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "bad-essen-lea-wiehengebirge",
@@ -12155,23 +11731,16 @@
       "seiten": [
         {
           "url": "https://www.lions-hg.de/",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 2
-        },
-        {
-          "url": "https://www.lions-hg.de/aktivitaeten",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 1
+          "httpStatus": null,
+          "error": "SSL-Fallback: SSLError",
+          "treffer": 0
         }
       ],
       "pfad404": {
-        "/": false,
-        "/aktivitaeten": false
+        "/": false
       },
       "eventsSicher": 0,
-      "eventsReview": 3
+      "eventsReview": 0
     },
     {
       "slug": "bad-homburg-weisser-turm",
@@ -12182,19 +11751,19 @@
           "url": "https://www.lc-hgwt.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 4
+          "treffer": 5
         },
         {
           "url": "https://www.lc-hgwt.de/veranstaltungen",
           "httpStatus": 200,
           "error": null,
-          "treffer": 5
+          "treffer": 6
         },
         {
           "url": "https://www.lc-hgwt.de/termine",
           "httpStatus": 200,
           "error": null,
-          "treffer": 4
+          "treffer": 6
         },
         {
           "url": "https://www.lc-hgwt.de/aktivitaeten",
@@ -12206,7 +11775,7 @@
           "url": "https://www.lc-hgwt.de/projekte",
           "httpStatus": 200,
           "error": null,
-          "treffer": 4
+          "treffer": 6
         }
       ],
       "pfad404": {
@@ -12216,7 +11785,7 @@
         "/aktivitaeten": false,
         "/projekte": false
       },
-      "eventsSicher": 11,
+      "eventsSicher": 17,
       "eventsReview": 10
     },
     {
@@ -12540,14 +12109,14 @@
           "url": "https://www.lionsclub-baesweiler.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 11
+          "treffer": 10
         }
       ],
       "pfad404": {
         "/": false
       },
       "eventsSicher": 2,
-      "eventsReview": 9
+      "eventsReview": 8
     },
     {
       "slug": "bassum-klosterbach-delme",
@@ -12663,32 +12232,14 @@
       "eventsReview": 5
     },
     {
-      "slug": "beckum-ahlen",
-      "clubName": "Lions Club Beckum-Ahlen",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lc-beckum-ahlen.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "bensberg-koenigsforst",
       "clubName": "Lions Club Bensberg-Königsforst",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "seiten": [
         {
           "url": "https://www.lc-bensberg.de/",
           "httpStatus": null,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='www.lc-bensberg.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lc-bensberg.de', port=443) at 0x7f3be94cc5c0>, 'Connection to www.lc-bensberg.de timed out. (connect timeout=8)'))",
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='www.lc-bensberg.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lc-bensberg.de', port=443) at 0x7565b62d7da0>, 'Connection to www.lc-bensberg.de timed out. (connect timeout=8)'))",
           "treffer": 0
         }
       ],
@@ -13067,24 +12618,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "berlin-europa-center",
-      "clubName": "Lions Club Berlin-Europa-Center",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-europacenter.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-europacenter.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lions-europacenter.de', port=443): Failed to resolve 'www.lions-europacenter.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "berlin-gendarmenmarkt",
       "clubName": "Lions Club Berlin-Gendarmenmarkt",
       "urlStatus": "verified",
@@ -13319,24 +12852,6 @@
         "/": false,
         "/termine": false,
         "/projekte": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "berlin-next",
-      "clubName": "Lions Club Berlin-NEXT",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lcbn.de/",
-          "httpStatus": null,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='www.lcbn.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lcbn.de', port=443) at 0x7f3bea0940e0>, 'Connection to www.lcbn.de timed out. (connect timeout=8)'))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -13633,12 +13148,6 @@
           "treffer": 0
         },
         {
-          "url": "https://www.Lions-Wannsee.de/2025/10/am-30-11-ist-weihnachtsmarkt/",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 0
-        },
-        {
           "url": "https://www.Lions-Wannsee.de/category/veranstaltungen/",
           "httpStatus": 200,
           "error": null,
@@ -13664,24 +13173,6 @@
       },
       "eventsSicher": 0,
       "eventsReview": 8
-    },
-    {
-      "slug": "berlin-wuhletal",
-      "clubName": "Lions Club Berlin-Wuhletal",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.berlin-wuhletal.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.berlin-wuhletal.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.berlin-wuhletal.lions.de', port=443): Failed to resolve 'www.berlin-wuhletal.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "berliner-ring",
@@ -13848,24 +13339,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "bielefeld-leineweber",
-      "clubName": "Lions Club Bielefeld Leineweber",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-leineweber.de/",
-          "httpStatus": null,
-          "error": "HTTP 403",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "bielefeld-phoenix",
       "clubName": "Lions Club Bielefeld Phoenix",
       "urlStatus": "verified",
@@ -13981,7 +13454,7 @@
           "url": "https://bischofsheim-mainspitze.lions.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 26
+          "treffer": 17
         },
         {
           "url": "https://bischofsheim-mainspitze.lions.de/termine",
@@ -13999,7 +13472,7 @@
           "url": "https://bischofsheim-mainspitze.lions.de/%C3%B6ffentliche-veranstaltungen",
           "httpStatus": 200,
           "error": null,
-          "treffer": 25
+          "treffer": 24
         },
         {
           "url": "https://bischofsheim-mainspitze.lions.de/aktuell",
@@ -14013,8 +13486,8 @@
         "/termine": false,
         "/projekte": false
       },
-      "eventsSicher": 22,
-      "eventsReview": 29
+      "eventsSicher": 13,
+      "eventsReview": 28
     },
     {
       "slug": "bitburg-pruem",
@@ -14611,7 +14084,7 @@
           "url": "https://borken.lions.de/terminplan",
           "httpStatus": 200,
           "error": null,
-          "treffer": 16
+          "treffer": 19
         },
         {
           "url": "https://borken.lions.de/lions-kochbuch",
@@ -14625,7 +14098,7 @@
         "/aktuell": false,
         "/home": false
       },
-      "eventsSicher": 24,
+      "eventsSicher": 27,
       "eventsReview": 1
     },
     {
@@ -14937,24 +14410,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "braunschweig-dankwarderode",
-      "clubName": "Lions Club Braunschweig Dankwarderode",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lionsclub-dankwarderode.de/",
-          "httpStatus": null,
-          "error": "HTTP 403",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "braunschweig-eulenspiegel",
       "clubName": "Lions Club Braunschweig-Eulenspiegel",
       "urlStatus": "verified",
@@ -15188,42 +14643,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "bremen-unterweser",
-      "clubName": "Lions Club Bremen-Unterweser",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lionsclub-bremen-unterweser.de/",
-          "httpStatus": null,
-          "error": "HTTP 503",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "bremen-wuemme",
-      "clubName": "Lions Club Bremen-Wümme",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.bremen-wuemme.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.bremen-wuemme.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.bremen-wuemme.lions.de', port=443): Failed to resolve 'www.bremen-wuemme.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "bremer-westen",
       "clubName": "Lions Club Bremer Westen",
       "urlStatus": "verified",
@@ -15276,12 +14695,12 @@
     {
       "slug": "bremerhaven-carlsburg",
       "clubName": "Lions Club Bremerhaven Carlsburg",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "seiten": [
         {
           "url": "http://lionsclub-bremerhaven.de/",
           "httpStatus": null,
-          "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+          "error": "HTTP 500",
           "treffer": 0
         }
       ],
@@ -15486,24 +14905,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "burgdorf-isernhagen",
-      "clubName": "Lions Club Burgdorf-Isernhagen",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.burgdorf-isernhagen.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.burgdorf-isernhagen.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.burgdorf-isernhagen.lions.de', port=443): Failed to resolve 'www.burgdorf-isernhagen.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "butzbach",
       "clubName": "Lions Club Butzbach",
       "urlStatus": "verified",
@@ -15621,24 +15022,6 @@
         "/projekte": false,
         "/aktuell": false,
         "/home": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "buende",
-      "clubName": "Lions Club Bünde",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.buende.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.buende.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.buende.lions.de', port=443): Failed to resolve 'www.buende.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -15777,8 +15160,8 @@
       "seiten": [
         {
           "url": "https://www.lions-rabenstein.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-rabenstein.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lions-rabenstein.de', port=443): Failed to resolve 'www.lions-rabenstein.de' ([Errno -2] Name or service not known)\"))",
+          "httpStatus": 200,
+          "error": null,
           "treffer": 0
         }
       ],
@@ -16138,13 +15521,13 @@
           "url": "https://lionsclub-cuxhaven.de/club-termine/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 26
+          "treffer": 29
         }
       ],
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 21,
+      "eventsSicher": 24,
       "eventsReview": 5
     },
     {
@@ -16660,7 +16043,7 @@
           "url": "https://www.lionsclub-diez.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 2
+          "treffer": 3
         },
         {
           "url": "https://www.lionsclub-diez.de/programme/",
@@ -16672,26 +16055,8 @@
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 1,
-      "eventsReview": 1
-    },
-    {
-      "slug": "dillenburg",
-      "clubName": "Lions Club Dillenburg",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-dillenburg.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
       "eventsSicher": 0,
-      "eventsReview": 0
+      "eventsReview": 3
     },
     {
       "slug": "dillenburg-oranien",
@@ -16784,7 +16149,7 @@
     {
       "slug": "dinslaken-2012",
       "clubName": "Lions Club Dinslaken 2012",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "seiten": [
         {
           "url": "https://www.lionsclub-dinslaken-2012.de/",
@@ -16896,13 +16261,13 @@
           "url": "https://www.lions-dorsten-hanse.de/termine.php",
           "httpStatus": 200,
           "error": null,
-          "treffer": 230
+          "treffer": 231
         }
       ],
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 217,
+      "eventsSicher": 218,
       "eventsReview": 33
     },
     {
@@ -16947,24 +16312,6 @@
         "/projekte": false,
         "/aktuell": false,
         "/home": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "dorsten-wulfen",
-      "clubName": "Lions Club Dorsten-Wulfen",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-dorsten-wulfen.de/",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": true
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -17147,24 +16494,6 @@
       "eventsReview": 4
     },
     {
-      "slug": "dortmund-reinoldus",
-      "clubName": "Lions Club Dortmund-Reinoldus",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://lions-dortmund-reinoldus.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='lions-dortmund-reinoldus.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='lions-dortmund-reinoldus.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "dortmund-rothe-erde",
       "clubName": "Lions Club Dortmund-Rothe Erde",
       "urlStatus": "verified",
@@ -17191,37 +16520,37 @@
           "url": "https://www.lionsclub-dortmund-tremonia.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 9
+          "treffer": 3
         },
         {
           "url": "https://www.lionsclub-dortmund-tremonia.de/veranstaltungen",
           "httpStatus": 200,
           "error": null,
-          "treffer": 9
+          "treffer": 3
         },
         {
           "url": "https://www.lionsclub-dortmund-tremonia.de/termine",
           "httpStatus": 200,
           "error": null,
-          "treffer": 9
+          "treffer": 3
         },
         {
           "url": "https://www.lionsclub-dortmund-tremonia.de/aktivitaeten",
           "httpStatus": 200,
           "error": null,
-          "treffer": 9
+          "treffer": 3
         },
         {
           "url": "https://www.lionsclub-dortmund-tremonia.de/projekte",
           "httpStatus": 200,
           "error": null,
-          "treffer": 9
+          "treffer": 3
         },
         {
           "url": "https://www.lionsclub-dortmund-tremonia.de/informationen/termine",
           "httpStatus": 200,
           "error": null,
-          "treffer": 9
+          "treffer": 3
         }
       ],
       "pfad404": {
@@ -17232,7 +16561,7 @@
         "/projekte": false
       },
       "eventsSicher": 12,
-      "eventsReview": 42
+      "eventsReview": 6
     },
     {
       "slug": "dortmund-union",
@@ -17597,13 +16926,13 @@
     {
       "slug": "duisburg-concordia",
       "clubName": "Lions Club Duisburg-Concordia",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "seiten": [
         {
           "url": "https://www.lions-concordia.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 0
+          "treffer": 2
         },
         {
           "url": "https://www.lions-concordia.de/veranstaltungen",
@@ -17625,8 +16954,14 @@
         },
         {
           "url": "https://www.lions-concordia.de/projekte",
-          "httpStatus": null,
-          "error": "HTTP 404",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 4
+        },
+        {
+          "url": "https://www.lions-concordia.de/aktuelles/",
+          "httpStatus": 200,
+          "error": null,
           "treffer": 0
         }
       ],
@@ -17635,10 +16970,10 @@
         "/veranstaltungen": true,
         "/termine": true,
         "/aktivitaeten": true,
-        "/projekte": true
+        "/projekte": false
       },
       "eventsSicher": 0,
-      "eventsReview": 0
+      "eventsReview": 6
     },
     {
       "slug": "duisburg-hamborn",
@@ -17697,24 +17032,6 @@
           "url": "https://lc-duelmen.de/news/ersatztermin-fuer-die-loewennacht-4-0-02-06-2018.html",
           "httpStatus": 200,
           "error": null,
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "dueren",
-      "clubName": "Lions Club Düren",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.dueren.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.dueren.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.dueren.lions.de', port=443): Failed to resolve 'www.dueren.lions.de' ([Errno -2] Name or service not known)\"))",
           "treffer": 0
         }
       ],
@@ -18080,13 +17397,19 @@
           "url": "https://www.lions-radschlaeger.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 0
+          "treffer": 1
         },
         {
           "url": "https://www.lions-radschlaeger.de/termine",
           "httpStatus": 200,
           "error": null,
           "treffer": 2
+        },
+        {
+          "url": "https://www.lions-radschlaeger.de/gewinnnummern-2026",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 0
         }
       ],
       "pfad404": {
@@ -18094,7 +17417,7 @@
         "/termine": false
       },
       "eventsSicher": 0,
-      "eventsReview": 2
+      "eventsReview": 3
     },
     {
       "slug": "duesseldorf-renaissance",
@@ -18265,19 +17588,26 @@
     {
       "slug": "duesseldorf-schloss-benrath",
       "clubName": "Lions Club Düsseldorf-Schloß Benrath",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "seiten": [
         {
           "url": "https://www.lc-benrath.de/",
-          "httpStatus": null,
-          "error": "ReadTimeout: HTTPSConnectionPool(host='www.lc-benrath.de', port=443): Read timed out. (read timeout=8)",
+          "httpStatus": 200,
+          "error": null,
           "treffer": 0
+        },
+        {
+          "url": "https://www.lc-benrath.de/termine",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 3
         }
       ],
       "pfad404": {
-        "/": false
+        "/": false,
+        "/termine": false
       },
-      "eventsSicher": 0,
+      "eventsSicher": 3,
       "eventsReview": 0
     },
     {
@@ -18570,8 +17900,8 @@
       "seiten": [
         {
           "url": "https://www.lions-en.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: ConnectionError",
+          "httpStatus": 200,
+          "error": null,
           "treffer": 0
         }
       ],
@@ -18966,24 +18296,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "essen-sententia",
-      "clubName": "Lions Club Essen Sententia",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.essen-sententia.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.essen-sententia.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.essen-sententia.lions.de', port=443): Failed to resolve 'www.essen-sententia.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "essen-assindia",
       "clubName": "Lions Club Essen-Assindia",
       "urlStatus": "verified",
@@ -19219,24 +18531,6 @@
       "eventsReview": 4
     },
     {
-      "slug": "essen-stadtwald",
-      "clubName": "Lions Club Essen-Stadtwald",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-stadtwald.de/",
-          "httpStatus": null,
-          "error": "HTTP 403",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "essen-werethina",
       "clubName": "Lions Club Essen-Werethina",
       "urlStatus": "verified",
@@ -19423,7 +18717,7 @@
           "url": "https://flensburg-alexandra.lions.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 17
+          "treffer": 15
         },
         {
           "url": "https://flensburg-alexandra.lions.de/termine",
@@ -19435,7 +18729,7 @@
           "url": "https://flensburg-alexandra.lions.de/home",
           "httpStatus": 200,
           "error": null,
-          "treffer": 17
+          "treffer": 15
         },
         {
           "url": "https://flensburg-alexandra.lions.de/buechermaerkte",
@@ -19455,26 +18749,8 @@
         "/termine": false,
         "/home": false
       },
-      "eventsSicher": 32,
+      "eventsSicher": 28,
       "eventsReview": 25
-    },
-    {
-      "slug": "flensburg-schiffbruecke",
-      "clubName": "Lions Club Flensburg-Schiffbrücke",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "http://www.flensburg-schiffbruecke.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPConnectionPool(host='www.flensburg-schiffbruecke.lions.de', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='www.flensburg-schiffbruecke.lions.de', port=80): Failed to resolve 'www.flensburg-schiffbruecke.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "floeha-augustusburg",
@@ -19503,13 +18779,13 @@
           "url": "https://www.lionsclub-frankenthal.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 9
+          "treffer": 8
         }
       ],
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 4,
+      "eventsSicher": 3,
       "eventsReview": 5
     },
     {
@@ -19638,31 +18914,6 @@
           "httpStatus": 200,
           "error": null,
           "treffer": 0
-        },
-        {
-          "url": "https://lions-frankfurt-cosmopolitan.de/veranstaltungen",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false,
-        "/veranstaltungen": true
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "frankfurt-eschenheimer-turm",
-      "clubName": "Lions Club Frankfurt-Eschenheimer Turm",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.eschenheimer-turm.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.eschenheimer-turm.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.eschenheimer-turm.de', port=443): Failed to resolve 'www.eschenheimer-turm.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
         }
       ],
       "pfad404": {
@@ -19696,16 +18947,16 @@
       "seiten": [
         {
           "url": "https://www.lc-ffm.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-          "treffer": 0
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 1
         }
       ],
       "pfad404": {
         "/": false
       },
       "eventsSicher": 0,
-      "eventsReview": 0
+      "eventsReview": 1
     },
     {
       "slug": "frankfurt-palmengarten",
@@ -19884,24 +19135,6 @@
       },
       "eventsSicher": 16,
       "eventsReview": 15
-    },
-    {
-      "slug": "freital",
-      "clubName": "Lions Club Freital",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lc-freital.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "freudenberg",
@@ -20156,7 +19389,7 @@
           "url": "https://www.lions-buer.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 7
+          "treffer": 6
         },
         {
           "url": "https://www.lions-buer.de/programm",
@@ -20168,7 +19401,7 @@
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 27,
+      "eventsSicher": 26,
       "eventsReview": 10
     },
     {
@@ -20202,8 +19435,8 @@
         },
         {
           "url": "http://www.lions-club-germersheim.de/termine",
-          "httpStatus": null,
-          "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+          "httpStatus": 200,
+          "error": null,
           "treffer": 0
         },
         {
@@ -20435,7 +19668,7 @@
           "url": "https://www.lionsclub-glauchau.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 3
+          "treffer": 9
         },
         {
           "url": "https://www.lionsclub-glauchau.de/projekte",
@@ -20454,7 +19687,7 @@
         "/": false,
         "/projekte": false
       },
-      "eventsSicher": 1,
+      "eventsSicher": 7,
       "eventsReview": 2
     },
     {
@@ -20501,24 +19734,6 @@
       },
       "eventsSicher": 25,
       "eventsReview": 2
-    },
-    {
-      "slug": "goslar-unitas-mundi",
-      "clubName": "Lions Club Goslar Unitas Mundi",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.unitas-mundi.org/",
-          "httpStatus": null,
-          "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "goslar-kaiserpfalz",
@@ -20717,24 +19932,6 @@
           "url": "http://lionsclub-greifswald.de/aktuelles/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "greiz",
-      "clubName": "Lions Club Greiz",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lionsclub-greiz.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
           "treffer": 0
         }
       ],
@@ -21237,31 +20434,19 @@
     {
       "slug": "hagen-asteria",
       "clubName": "Lions Club Hagen-Asteria",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "seiten": [
         {
           "url": "https://www.lions-hagen-asteria.de/",
-          "httpStatus": 200,
-          "error": null,
+          "httpStatus": null,
+          "error": "ReadTimeout: HTTPSConnectionPool(host='www.lions-hagen-asteria.de', port=443): Read timed out. (read timeout=8)",
           "treffer": 0
-        },
-        {
-          "url": "https://www.lions-hagen-asteria.de/category/Aktuelles/",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 0
-        },
-        {
-          "url": "https://www.lions-hagen-asteria.de/mitgliederbereich/jahresprogramm/",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 1
         }
       ],
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 1,
+      "eventsSicher": 0,
       "eventsReview": 0
     },
     {
@@ -21296,13 +20481,20 @@
       "seiten": [
         {
           "url": "https://www.lions-club-hagen-mark.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-club-hagen-mark.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lions-club-hagen-mark.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 0
+        },
+        {
+          "url": "https://www.lions-club-hagen-mark.de/projekte",
+          "httpStatus": 200,
+          "error": null,
           "treffer": 0
         }
       ],
       "pfad404": {
-        "/": false
+        "/": false,
+        "/projekte": false
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -21491,7 +20683,7 @@
           "url": "http://lions-hamburg67.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 17
+          "treffer": 20
         },
         {
           "url": "http://lions-hamburg67.de/projekte",
@@ -21510,7 +20702,7 @@
         "/": false,
         "/projekte": false
       },
-      "eventsSicher": 19,
+      "eventsSicher": 22,
       "eventsReview": 3
     },
     {
@@ -22249,19 +21441,13 @@
           "url": "https://www.lions-hamm-bad-hamm.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 4
+          "treffer": 5
         },
         {
           "url": "https://www.lions-hamm-bad-hamm.de/projekte",
           "httpStatus": 200,
           "error": null,
           "treffer": 0
-        },
-        {
-          "url": "https://www.lions-hamm-bad-hamm.de/projekte/lions-lesen-lieblingsbuecher/",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 7
         },
         {
           "url": "https://www.lions-hamm-bad-hamm.de/projekte/weihnachtsmarkt/",
@@ -22280,8 +21466,8 @@
         "/": false,
         "/projekte": false
       },
-      "eventsSicher": 4,
-      "eventsReview": 7
+      "eventsSicher": 2,
+      "eventsReview": 3
     },
     {
       "slug": "hamm-hammona",
@@ -22300,24 +21486,6 @@
       },
       "eventsSicher": 0,
       "eventsReview": 2
-    },
-    {
-      "slug": "hanau",
-      "clubName": "Lions Club Hanau",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-hanau.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-hanau.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lions-hanau.de', port=443): Failed to resolve 'www.lions-hanau.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "hanau-am-limes",
@@ -22367,7 +21535,7 @@
     {
       "slug": "hanau-schloss-philippsruhe",
       "clubName": "Lions Club Hanau-Schloss Philippsruhe",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "seiten": [
         {
           "url": "http://www.lionsclub-hanau-schloss-philippsruhe.de/",
@@ -22816,13 +21984,7 @@
           "url": "https://www.lions-hassloch.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 0
-        },
-        {
-          "url": "https://www.lions-hassloch.de/der-weihnachtsmarkt-l%C3%A4uft.html",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 0
+          "treffer": 2
         },
         {
           "url": "https://www.lions-hassloch.de/weihnachtsmarkt-der-1000-lichter.html",
@@ -22834,26 +21996,8 @@
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "hattersheim-kriftel",
-      "clubName": "Lions Club Hattersheim-Kriftel",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.hattersheim-kriftel.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.hattersheim-kriftel.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.hattersheim-kriftel.lions.de', port=443): Failed to resolve 'www.hattersheim-kriftel.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
+      "eventsSicher": 1,
+      "eventsReview": 1
     },
     {
       "slug": "hattingen-ruhr",
@@ -23186,24 +22330,6 @@
       },
       "eventsSicher": 14,
       "eventsReview": 10
-    },
-    {
-      "slug": "herford-radewiga",
-      "clubName": "Lions Club Herford-Radewiga",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.herford-radewiga.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.herford-radewiga.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.herford-radewiga.lions.de', port=443): Failed to resolve 'www.herford-radewiga.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "hermannsburg-bergen",
@@ -23683,24 +22809,6 @@
       "eventsReview": 12
     },
     {
-      "slug": "hofheim-rhein-main",
-      "clubName": "Lions Club Hofheim Rhein-Main",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lionsclub-hofheim-rhein-main.de/",
-          "httpStatus": null,
-          "error": "HTTP 403",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "hofheim-am-taunus",
       "clubName": "Lions Club Hofheim am Taunus",
       "urlStatus": "verified",
@@ -23793,8 +22901,8 @@
       "seiten": [
         {
           "url": "https://www.lions-hunsrueck.de/",
-          "httpStatus": null,
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='www.lions-hunsrueck.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lions-hunsrueck.de', port=443) at 0x7f3be9808950>, 'Connection to www.lions-hunsrueck.de timed out. (connect timeout=8)'))",
+          "httpStatus": 200,
+          "error": null,
           "treffer": 0
         }
       ],
@@ -24507,12 +23615,12 @@
     {
       "slug": "kassel",
       "clubName": "Lions Club Kassel",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "seiten": [
         {
           "url": "https://www.lc-kassel.de/",
-          "httpStatus": 200,
-          "error": null,
+          "httpStatus": null,
+          "error": "ReadTimeout: HTTPSConnectionPool(host='www.lc-kassel.de', port=443): Read timed out. (read timeout=8)",
           "treffer": 0
         }
       ],
@@ -24540,12 +23648,6 @@
           "treffer": 0
         },
         {
-          "url": "https://kassel-herkules.lions.de/projekte",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
-        },
-        {
           "url": "https://kassel-herkules.lions.de/aktuell",
           "httpStatus": 200,
           "error": null,
@@ -24561,7 +23663,6 @@
       "pfad404": {
         "/": false,
         "/termine": false,
-        "/projekte": true,
         "/aktuell": false,
         "/home": false
       },
@@ -25144,24 +24245,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "krefeld-niederrhein",
-      "clubName": "Lions Club Krefeld-Niederrhein",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.krefeld-niederrhein.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.krefeld-niederrhein.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.krefeld-niederrhein.lions.de', port=443): Failed to resolve 'www.krefeld-niederrhein.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "kreuzau-rureifel",
       "clubName": "Lions Club Kreuzau-Rureifel",
       "urlStatus": "verified",
@@ -25310,7 +24393,7 @@
         {
           "url": "http://www.lc-claudia-ara.de/",
           "httpStatus": null,
-          "error": "ConnectTimeout: HTTPConnectionPool(host='www.lc-claudia-ara.de', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.lc-claudia-ara.de', port=80) at 0x7f3be99e9220>, 'Connection to www.lc-claudia-ara.de timed out. (connect timeout=8)'))",
+          "error": "ConnectTimeout: HTTPConnectionPool(host='www.lc-claudia-ara.de', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.lc-claudia-ara.de', port=80) at 0x7565b585e0c0>, 'Connection to www.lc-claudia-ara.de timed out. (connect timeout=8)'))",
           "treffer": 0
         }
       ],
@@ -25517,24 +24600,6 @@
       "eventsReview": 2
     },
     {
-      "slug": "koeln-vitellius",
-      "clubName": "Lions Club Köln-Vitellius",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.Koeln-Vitellius.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "koenigs-wusterhausen",
       "clubName": "Lions Club Königs Wusterhausen",
       "urlStatus": "verified",
@@ -25543,14 +24608,14 @@
           "url": "https://www.lionsclub-kw.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 9
+          "treffer": 8
         }
       ],
       "pfad404": {
         "/": false
       },
       "eventsSicher": 8,
-      "eventsReview": 1
+      "eventsReview": 0
     },
     {
       "slug": "koenigsbrueck",
@@ -26026,24 +25091,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "langeoog",
-      "clubName": "Lions Club Langeoog",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-club-langeoog.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "langeoog-graefin-anna",
       "clubName": "Lions Club Langeoog Gräfin Anna",
       "urlStatus": "verified",
@@ -26088,16 +25135,29 @@
       "seiten": [
         {
           "url": "https://www.lions-laubach.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-laubach.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lions-laubach.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 2
+        },
+        {
+          "url": "https://www.lions-laubach.de/veranstaltungen",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 0
+        },
+        {
+          "url": "https://www.lions-laubach.de/bucherlowen-cup",
+          "httpStatus": 200,
+          "error": null,
           "treffer": 0
         }
       ],
       "pfad404": {
-        "/": false
+        "/": false,
+        "/veranstaltungen": false
       },
       "eventsSicher": 0,
-      "eventsReview": 0
+      "eventsReview": 2
     },
     {
       "slug": "lauterbach-vogelsberg",
@@ -26303,24 +25363,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "leipzig-leipziger-ring",
-      "clubName": "Lions Club Leipzig-Leipziger Ring",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "http://www.lions-leipziger-ring.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPConnectionPool(host='www.lions-leipziger-ring.de', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='www.lions-leipziger-ring.de', port=80): Failed to resolve 'www.lions-leipziger-ring.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "leipzig-saxonia",
       "clubName": "Lions Club Leipzig-Saxonia",
       "urlStatus": "verified",
@@ -26450,24 +25492,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "leverkusen-rhenania",
-      "clubName": "Lions Club Leverkusen-Rhenania",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lc-rhenania.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: ConnectionError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "lilienthal",
       "clubName": "Lions Club Lilienthal",
       "urlStatus": "verified",
@@ -26497,24 +25521,6 @@
       },
       "eventsSicher": 0,
       "eventsReview": 3
-    },
-    {
-      "slug": "limbach-oberfrohna-johann-esche",
-      "clubName": "Lions Club Limbach-Oberfrohna Johann Esche",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-johannesche.de/",
-          "httpStatus": null,
-          "error": "HTTP 503",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "limburg-mittellahn",
@@ -26956,12 +25962,6 @@
           "treffer": 1
         },
         {
-          "url": "https://www.lions-luebeck-holstentor.de/veranstaltungen",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
-        },
-        {
           "url": "https://www.lions-luebeck-holstentor.de/aktivitaeten",
           "httpStatus": 200,
           "error": null,
@@ -26970,29 +25970,10 @@
       ],
       "pfad404": {
         "/": false,
-        "/veranstaltungen": true,
         "/aktivitaeten": false
       },
       "eventsSicher": 0,
       "eventsReview": 1
-    },
-    {
-      "slug": "luebeck-trave",
-      "clubName": "Lions Club Lübeck-Trave",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lionsclub-luebeck-trave.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "luebecker-bucht",
@@ -27180,7 +26161,7 @@
     {
       "slug": "lueneburg",
       "clubName": "Lions Club Lüneburg",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "seiten": [
         {
           "url": "https://www.lionsclub-lueneburg.de/",
@@ -27224,24 +26205,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "lueneburg-ilmenau",
-      "clubName": "Lions Club Lüneburg-Ilmenau",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lionsclub-lueneburg-ilmenau.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "luenen",
       "clubName": "Lions Club Lünen",
       "urlStatus": "verified",
@@ -27270,24 +26233,6 @@
         "/aktivitaeten": false
       },
       "eventsSicher": 3,
-      "eventsReview": 0
-    },
-    {
-      "slug": "ms-deutschland",
-      "clubName": "Lions Club MS Deutschland",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lc-ms-deutschland.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.lc-ms-deutschland.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lc-ms-deutschland.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
       "eventsReview": 0
     },
     {
@@ -27597,24 +26542,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "mainz-schoenborn",
-      "clubName": "Lions Club Mainz-Schönborn",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://http.//www.lc-mainz-schoenborn.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='http.', port=443): Max retries exceeded with url: //www.lc-mainz-schoenborn.de/ (Caused by NameResolutionError(\"HTTPSConnection(host='http', port=443): Failed to resolve 'http' ([Errno -3] Temporary failure in name resolution)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "marburg",
       "clubName": "Lions Club Marburg",
       "urlStatus": "verified",
@@ -27751,16 +26678,16 @@
       "seiten": [
         {
           "url": "https://www.lionsclub-marl.de/",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 2
         }
       ],
       "pfad404": {
-        "/": true
+        "/": false
       },
       "eventsSicher": 0,
-      "eventsReview": 0
+      "eventsReview": 2
     },
     {
       "slug": "marl-im-revier",
@@ -27771,7 +26698,7 @@
           "url": "http://www.lions-marl-im-revier.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 14
+          "treffer": 11
         },
         {
           "url": "http://www.lions-marl-im-revier.de/projekte",
@@ -27783,7 +26710,7 @@
           "url": "http://www.lions-marl-im-revier.de/aktuelles/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 70
+          "treffer": 67
         },
         {
           "url": "http://www.lions-marl-im-revier.de/aktuell/termine/",
@@ -27814,8 +26741,8 @@
         "/": false,
         "/projekte": false
       },
-      "eventsSicher": 72,
-      "eventsReview": 58
+      "eventsSicher": 67,
+      "eventsReview": 57
     },
     {
       "slug": "mayen",
@@ -27826,7 +26753,7 @@
           "url": "https://mayen.lions.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 23
+          "treffer": 19
         },
         {
           "url": "https://mayen.lions.de/termine",
@@ -27844,19 +26771,19 @@
           "url": "https://mayen.lions.de/aktuell",
           "httpStatus": 200,
           "error": null,
-          "treffer": 38
+          "treffer": 36
         },
         {
           "url": "https://mayen.lions.de/home",
           "httpStatus": 200,
           "error": null,
-          "treffer": 23
+          "treffer": 19
         },
         {
           "url": "https://mayen.lions.de/lions-b%C3%BCcherbasar",
           "httpStatus": 200,
           "error": null,
-          "treffer": 36
+          "treffer": 35
         }
       ],
       "pfad404": {
@@ -27866,7 +26793,7 @@
         "/aktuell": false,
         "/home": false
       },
-      "eventsSicher": 66,
+      "eventsSicher": 55,
       "eventsReview": 54
     },
     {
@@ -28110,9 +27037,9 @@
         },
         {
           "url": "https://Melsungen.Lions.de/aktuell",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 3
+          "httpStatus": null,
+          "error": "ReadTimeout: HTTPSConnectionPool(host='melsungen.lions.de', port=443): Read timed out. (read timeout=8)",
+          "treffer": 0
         },
         {
           "url": "https://Melsungen.Lions.de/home",
@@ -28128,8 +27055,8 @@
         "/aktuell": false,
         "/home": false
       },
-      "eventsSicher": 2,
-      "eventsReview": 1
+      "eventsSicher": 0,
+      "eventsReview": 0
     },
     {
       "slug": "menden",
@@ -28205,36 +27132,12 @@
     {
       "slug": "merseburg",
       "clubName": "Lions Club Merseburg",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "seiten": [
         {
           "url": "https://www.lionsclub-merseburg.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 0
-        },
-        {
-          "url": "https://www.lionsclub-merseburg.de/veranstaltungen",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
-        },
-        {
-          "url": "https://www.lionsclub-merseburg.de/termine",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
-        },
-        {
-          "url": "https://www.lionsclub-merseburg.de/aktivitaeten",
-          "httpStatus": null,
-          "error": "HTTP 404",
-          "treffer": 0
-        },
-        {
-          "url": "https://www.lionsclub-merseburg.de/projekte",
-          "httpStatus": null,
-          "error": "HTTP 404",
           "treffer": 0
         },
         {
@@ -28251,11 +27154,7 @@
         }
       ],
       "pfad404": {
-        "/": false,
-        "/veranstaltungen": true,
-        "/termine": true,
-        "/aktivitaeten": true,
-        "/projekte": true
+        "/": false
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -28992,7 +27891,7 @@
     {
       "slug": "muenster-westphalia",
       "clubName": "Lions Club Münster-Westphalia",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "seiten": [
         {
           "url": "http://www.lc-westphalia.de/",
@@ -29683,7 +28582,7 @@
           "url": "https://neuwied-andernach.lions.de/buecherverkauf",
           "httpStatus": 200,
           "error": null,
-          "treffer": 1
+          "treffer": 0
         }
       ],
       "pfad404": {
@@ -29694,7 +28593,7 @@
         "/home": false
       },
       "eventsSicher": 1,
-      "eventsReview": 2
+      "eventsReview": 1
     },
     {
       "slug": "nidderau",
@@ -29717,7 +28616,7 @@
           "url": "https://www.lions-nidderau.de/Ueber-uns/Clubanbende/Termine/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 26
+          "treffer": 41
         },
         {
           "url": "https://www.lions-nidderau.de/Benefizveranstaltungen/",
@@ -29735,7 +28634,7 @@
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 22,
+      "eventsSicher": 37,
       "eventsReview": 27
     },
     {
@@ -30234,58 +29133,12 @@
     {
       "slug": "oberharz",
       "clubName": "Lions Club Oberharz",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "seiten": [
         {
           "url": "https://www.lions-club-oberharz.de/",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 0
-        },
-        {
-          "url": "https://www.lions-club-oberharz.de/veranstaltungen",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 0
-        },
-        {
-          "url": "https://www.lions-club-oberharz.de/termine",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 0
-        },
-        {
-          "url": "https://www.lions-club-oberharz.de/aktivitaeten",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 0
-        },
-        {
-          "url": "https://www.lions-club-oberharz.de/projekte",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false,
-        "/veranstaltungen": false,
-        "/termine": false,
-        "/aktivitaeten": false,
-        "/projekte": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "oberhausen",
-      "clubName": "Lions Club Oberhausen",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.oberhausen.lions.de/",
           "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.oberhausen.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.oberhausen.lions.de', port=443): Failed to resolve 'www.oberhausen.lions.de' ([Errno -2] Name or service not known)\"))",
+          "error": "ReadTimeout: HTTPSConnectionPool(host='www.lions-club-oberharz.de', port=443): Read timed out. (read timeout=8)",
           "treffer": 0
         }
       ],
@@ -30594,24 +29447,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "oldenburg-willa-thorade",
-      "clubName": "Lions Club Oldenburg Willa Thorade",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lc-oldenburg-willathorade.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.lc-oldenburg-willathorade.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lc-oldenburg-willathorade.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "oldenburg-in-holstein",
       "clubName": "Lions Club Oldenburg in Holstein",
       "urlStatus": "verified",
@@ -30724,7 +29559,7 @@
           "url": "https://www.lionsclub-olpe-am-biggesee.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 16
+          "treffer": 18
         },
         {
           "url": "https://www.lionsclub-olpe-am-biggesee.de/termine",
@@ -30744,7 +29579,7 @@
         "/termine": false,
         "/projekte": false
       },
-      "eventsSicher": 29,
+      "eventsSicher": 31,
       "eventsReview": 3
     },
     {
@@ -31059,7 +29894,7 @@
           "url": "https://osterholz.lions.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 17
+          "treffer": 16
         },
         {
           "url": "https://osterholz.lions.de/termine",
@@ -31083,7 +29918,7 @@
           "url": "https://osterholz.lions.de/home",
           "httpStatus": 200,
           "error": null,
-          "treffer": 17
+          "treffer": 16
         }
       ],
       "pfad404": {
@@ -31093,7 +29928,7 @@
         "/aktuell": false,
         "/home": false
       },
-      "eventsSicher": 32,
+      "eventsSicher": 30,
       "eventsReview": 2
     },
     {
@@ -31318,7 +30153,7 @@
     {
       "slug": "peine",
       "clubName": "Lions Club Peine",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "seiten": [
         {
           "url": "http://www.lions-club-peine.de/",
@@ -31342,14 +30177,14 @@
           "url": "https://www.lionsclub-ps.com/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 3
+          "treffer": 0
         }
       ],
       "pfad404": {
         "/": false
       },
       "eventsSicher": 0,
-      "eventsReview": 3
+      "eventsReview": 0
     },
     {
       "slug": "pirna",
@@ -31598,24 +30433,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "querfurt",
-      "clubName": "Lions Club Querfurt",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.Lionsclub-Querfurt.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.lionsclub-querfurt.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lionsclub-querfurt.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "quickborn",
       "clubName": "Lions Club Quickborn",
       "urlStatus": "verified",
@@ -31761,13 +30578,41 @@
       "seiten": [
         {
           "url": "http://www.lions-club-ratingen.de/",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 0
+        },
+        {
+          "url": "http://www.lions-club-ratingen.de/veranstaltungen",
           "httpStatus": null,
-          "error": "ReadTimeout: HTTPConnectionPool(host='www.lions-club-ratingen.de', port=80): Read timed out. (read timeout=8)",
+          "error": "HTTP 404",
+          "treffer": 0
+        },
+        {
+          "url": "http://www.lions-club-ratingen.de/termine",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 0
+        },
+        {
+          "url": "http://www.lions-club-ratingen.de/aktivitaeten",
+          "httpStatus": null,
+          "error": "HTTP 404",
+          "treffer": 0
+        },
+        {
+          "url": "http://www.lions-club-ratingen.de/projekte",
+          "httpStatus": null,
+          "error": "HTTP 404",
           "treffer": 0
         }
       ],
       "pfad404": {
-        "/": false
+        "/": false,
+        "/veranstaltungen": true,
+        "/termine": false,
+        "/aktivitaeten": true,
+        "/projekte": true
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -31891,7 +30736,7 @@
           "url": "https://remscheid.lions.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 45
+          "treffer": 56
         },
         {
           "url": "https://remscheid.lions.de/termine",
@@ -31909,19 +30754,19 @@
           "url": "https://remscheid.lions.de/aktuell",
           "httpStatus": 200,
           "error": null,
-          "treffer": 53
+          "treffer": 56
         },
         {
           "url": "https://remscheid.lions.de/home",
           "httpStatus": 200,
           "error": null,
-          "treffer": 45
+          "treffer": 56
         },
         {
           "url": "https://remscheid.lions.de/termine1",
           "httpStatus": 200,
           "error": null,
-          "treffer": 44
+          "treffer": 48
         },
         {
           "url": "https://remscheid.lions.de/documents/4052036/0/B%C3%BCchermarkt%2C+Signal.jpg/8a2b5222-d55a-765b-64b8-01b1abc1c445",
@@ -31943,7 +30788,7 @@
         "/aktuell": false,
         "/home": false
       },
-      "eventsSicher": 122,
+      "eventsSicher": 151,
       "eventsReview": 75
     },
     {
@@ -31973,7 +30818,7 @@
           "url": "https://remscheid-wilhelm-conrad-roentgen.lions.de/aktuell",
           "httpStatus": 200,
           "error": null,
-          "treffer": 13
+          "treffer": 10
         },
         {
           "url": "https://remscheid-wilhelm-conrad-roentgen.lions.de/home",
@@ -31989,7 +30834,7 @@
         "/aktuell": false,
         "/home": false
       },
-      "eventsSicher": 12,
+      "eventsSicher": 9,
       "eventsReview": 1
     },
     {
@@ -32300,24 +31145,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "rimbach-weschnitztal",
-      "clubName": "Lions Club Rimbach-Weschnitztal",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lionsclub-rimbach-weschnitztal.de/",
-          "httpStatus": null,
-          "error": "HTTP 403",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "ritterhude",
       "clubName": "Lions Club Ritterhude",
       "urlStatus": "verified",
@@ -32409,13 +31236,19 @@
           "httpStatus": 200,
           "error": null,
           "treffer": 0
+        },
+        {
+          "url": "https://www.lions-rotenburg.de/aktuelles.php",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 3
         }
       ],
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 0,
-      "eventsReview": 0
+      "eventsSicher": 1,
+      "eventsReview": 2
     },
     {
       "slug": "ruesselsheim",
@@ -32560,24 +31393,6 @@
       },
       "eventsSicher": 6,
       "eventsReview": 1
-    },
-    {
-      "slug": "saarbruecken-st-johann",
-      "clubName": "Lions Club Saarbrücken-St. Johann",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-saarbruecken.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "saarburg",
@@ -32738,7 +31553,7 @@
     {
       "slug": "sangerhausen-rosenstadt",
       "clubName": "Lions Club Sangerhausen-Rosenstadt",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "seiten": [
         {
           "url": "https://www.lions-sangerhausen.de/",
@@ -32762,14 +31577,14 @@
           "url": "https://www.lionsclub-scheessel.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 0
+          "treffer": 2
         }
       ],
       "pfad404": {
         "/": false
       },
       "eventsSicher": 0,
-      "eventsReview": 0
+      "eventsReview": 2
     },
     {
       "slug": "schmallenberg-hochsauerland",
@@ -32897,24 +31712,6 @@
           "url": "http://www.lions-schwedt.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "schwerin",
-      "clubName": "Lions Club Schwerin",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-schwerin.de/",
-          "httpStatus": null,
-          "error": "HTTP 403",
           "treffer": 0
         }
       ],
@@ -33173,24 +31970,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "seesen-osterode-roswitha-von-gandersheim",
-      "clubName": "Lions Club Seesen-Osterode Roswitha von Gandersheim",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.seesen-osterode-roswitha-von-gandersheim.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.seesen-osterode-roswitha-von-gandersheim.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.seesen-osterode-roswitha-von-gandersheim.lions.de', port=443): Failed to resolve 'www.seesen-osterode-roswitha-von-gandersheim.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "segeberg",
       "clubName": "Lions Club Segeberg",
       "urlStatus": "verified",
@@ -33263,7 +32042,7 @@
           "url": "https://seligenstadt.lions.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 0
+          "treffer": 1
         },
         {
           "url": "https://seligenstadt.lions.de/projekte",
@@ -33297,7 +32076,7 @@
         "/home": false
       },
       "eventsSicher": 0,
-      "eventsReview": 1
+      "eventsReview": 2
     },
     {
       "slug": "senftenberg",
@@ -33646,7 +32425,7 @@
     {
       "slug": "sondershausen",
       "clubName": "Lions Club Sondershausen",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "seiten": [
         {
           "url": "https://www.lionsclub-sondershausen.de/",
@@ -33802,9 +32581,9 @@
         },
         {
           "url": "https://www.lions-springe.de/projekte",
-          "httpStatus": null,
-          "error": "SSL-Fallback: ConnectionError",
-          "treffer": 0
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 6
         },
         {
           "url": "https://www.lions-springe.de/documents/2363269/74112271/F%C3%B6rderprogramm.pdf/9337a57c-b4b7-4cb1-0721-bd498d1921b2",
@@ -33821,7 +32600,7 @@
         "/projekte": false
       },
       "eventsSicher": 0,
-      "eventsReview": 30
+      "eventsReview": 36
     },
     {
       "slug": "sprockhoevel",
@@ -34176,24 +32955,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "stormarn",
-      "clubName": "Lions Club Stormarn",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.stormarn.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.stormarn.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.stormarn.lions.de', port=443): Failed to resolve 'www.stormarn.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "strausberg",
       "clubName": "Lions Club Strausberg",
       "urlStatus": "verified",
@@ -34258,7 +33019,7 @@
           "url": "https://www.lcsl.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 15
+          "treffer": 17
         },
         {
           "url": "https://www.lcsl.de/actvity/buecherbasar/",
@@ -34270,26 +33031,8 @@
       "pfad404": {
         "/": false
       },
-      "eventsSicher": 25,
+      "eventsSicher": 27,
       "eventsReview": 9
-    },
-    {
-      "slug": "sulzbach-am-taunus",
-      "clubName": "Lions Club Sulzbach am Taunus",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-club-sulzbach.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "sylt",
@@ -34341,9 +33084,9 @@
         },
         {
           "url": "https://suedharz.lions.de/aktuell",
-          "httpStatus": 200,
-          "error": null,
-          "treffer": 4
+          "httpStatus": null,
+          "error": "ReadTimeout: HTTPSConnectionPool(host='suedharz.lions.de', port=443): Read timed out. (read timeout=8)",
+          "treffer": 0
         }
       ],
       "pfad404": {
@@ -34351,8 +33094,8 @@
         "/termine": false,
         "/projekte": false
       },
-      "eventsSicher": 3,
-      "eventsReview": 5
+      "eventsSicher": 1,
+      "eventsReview": 3
     },
     {
       "slug": "suedtondern",
@@ -34385,8 +33128,8 @@
         },
         {
           "url": "https://www.lions-club-tecklenburg.de/projekte",
-          "httpStatus": null,
-          "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+          "httpStatus": 200,
+          "error": null,
           "treffer": 0
         }
       ],
@@ -34476,7 +33219,7 @@
           "url": "https://travemuende.lions.de/lions-flohmarkt-2027",
           "httpStatus": 200,
           "error": null,
-          "treffer": 7
+          "treffer": 8
         },
         {
           "url": "https://travemuende.lions.de/termine1",
@@ -34490,8 +33233,8 @@
         "/termine": false,
         "/home": false
       },
-      "eventsSicher": 1,
-      "eventsReview": 17
+      "eventsSicher": 5,
+      "eventsReview": 14
     },
     {
       "slug": "trier",
@@ -34512,8 +33255,8 @@
         },
         {
           "url": "http://www.lions-trier.de/projekte",
-          "httpStatus": 200,
-          "error": null,
+          "httpStatus": null,
+          "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
           "treffer": 0
         }
       ],
@@ -34839,24 +33582,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "vallendar",
-      "clubName": "Lions Club Vallendar",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-vallendar.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "vallendar-whu",
       "clubName": "Lions Club Vallendar WHU",
       "urlStatus": "verified",
@@ -34976,24 +33701,6 @@
         "/projekte": false,
         "/aktuell": false,
         "/home": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "verl",
-      "clubName": "Lions Club Verl",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lc-verl.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.lc-verl.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lc-verl.de', port=443): Failed to resolve 'www.lc-verl.de' ([Errno -5] No address associated with hostname)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -35123,24 +33830,6 @@
         "/projekte": false,
         "/aktuell": false,
         "/home": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "voreifel",
-      "clubName": "Lions Club Voreifel",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.voreifel.lions.de/",
-          "httpStatus": null,
-          "error": "ConnectionError: HTTPSConnectionPool(host='www.voreifel.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.voreifel.lions.de', port=443): Failed to resolve 'www.voreifel.lions.de' ([Errno -2] Name or service not known)\"))",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -35331,24 +34020,6 @@
       "eventsReview": 0
     },
     {
-      "slug": "wandlitz-barnimerland",
-      "clubName": "Lions Club Wandlitz-Barnimerland",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lionsclub-wandlitz.de/",
-          "httpStatus": null,
-          "error": "HTTP 403",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
       "slug": "wanne-eickel",
       "clubName": "Lions Club Wanne-Eickel",
       "urlStatus": "verified",
@@ -35436,24 +34107,6 @@
       },
       "eventsSicher": 4,
       "eventsReview": 48
-    },
-    {
-      "slug": "warendorf",
-      "clubName": "Lions Club Warendorf",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-warendorf.de/",
-          "httpStatus": null,
-          "error": "SSL-Fallback: SSLError",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
     },
     {
       "slug": "warnemuende",
@@ -35603,20 +34256,26 @@
           "url": "https://weimar-classic.lions.de/projekte",
           "httpStatus": 200,
           "error": null,
-          "treffer": 14
+          "treffer": 12
         },
         {
           "url": "https://weimar-classic.lions.de/aktuell",
           "httpStatus": 200,
           "error": null,
           "treffer": 6
+        },
+        {
+          "url": "https://weimar-classic.lions.de/aktuelles",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 0
         }
       ],
       "pfad404": {
         "/": false,
         "/projekte": false
       },
-      "eventsSicher": 19,
+      "eventsSicher": 17,
       "eventsReview": 1
     },
     {
@@ -35991,7 +34650,7 @@
           "url": "http://www.lc-wetzlar-charlotte-buff.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 9
+          "treffer": 10
         },
         {
           "url": "http://www.lc-wetzlar-charlotte-buff.de/projekte",
@@ -36016,7 +34675,7 @@
         "/": false,
         "/projekte": false
       },
-      "eventsSicher": 9,
+      "eventsSicher": 10,
       "eventsReview": 9
     },
     {
@@ -36053,31 +34712,31 @@
           "url": "https://www.lions-Wienhausen.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 3
+          "treffer": 0
         },
         {
           "url": "https://www.lions-Wienhausen.de/veranstaltungen",
           "httpStatus": 200,
           "error": null,
-          "treffer": 3
+          "treffer": 0
         },
         {
           "url": "https://www.lions-Wienhausen.de/termine",
           "httpStatus": 200,
           "error": null,
-          "treffer": 3
+          "treffer": 0
         },
         {
           "url": "https://www.lions-Wienhausen.de/aktivitaeten",
           "httpStatus": 200,
           "error": null,
-          "treffer": 3
+          "treffer": 0
         },
         {
           "url": "https://www.lions-Wienhausen.de/projekte",
           "httpStatus": 200,
           "error": null,
-          "treffer": 3
+          "treffer": 0
         }
       ],
       "pfad404": {
@@ -36087,7 +34746,7 @@
         "/aktivitaeten": false,
         "/projekte": false
       },
-      "eventsSicher": 15,
+      "eventsSicher": 0,
       "eventsReview": 0
     },
     {
@@ -36599,14 +35258,14 @@
           "url": "https://www.lions-club-witten.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 2
+          "treffer": 0
         }
       ],
       "pfad404": {
         "/": false
       },
       "eventsSicher": 0,
-      "eventsReview": 2
+      "eventsReview": 0
     },
     {
       "slug": "witten-rebecca-hanf",
@@ -36779,7 +35438,7 @@
           "url": "https://wittmund.lions.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 8
+          "treffer": 0
         },
         {
           "url": "https://wittmund.lions.de/termine",
@@ -36797,13 +35456,13 @@
           "url": "https://wittmund.lions.de/aktuell",
           "httpStatus": 200,
           "error": null,
-          "treffer": 16
+          "treffer": 10
         },
         {
           "url": "https://wittmund.lions.de/home",
           "httpStatus": 200,
           "error": null,
-          "treffer": 8
+          "treffer": 0
         }
       ],
       "pfad404": {
@@ -36813,8 +35472,8 @@
         "/aktuell": false,
         "/home": false
       },
-      "eventsSicher": 26,
-      "eventsReview": 13
+      "eventsSicher": 14,
+      "eventsReview": 3
     },
     {
       "slug": "wolfenbuettel",
@@ -36895,13 +35554,13 @@
           "url": "https://wolfsburg-hoffmann-von-fallersleben.lions.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 7
+          "treffer": 0
         },
         {
           "url": "https://wolfsburg-hoffmann-von-fallersleben.lions.de/home",
           "httpStatus": 200,
           "error": null,
-          "treffer": 7
+          "treffer": 0
         }
       ],
       "pfad404": {
@@ -36909,7 +35568,7 @@
         "/home": false
       },
       "eventsSicher": 0,
-      "eventsReview": 14
+      "eventsReview": 0
     },
     {
       "slug": "wolfsburg-new-generation",
@@ -37255,21 +35914,21 @@
           "url": "https://www.lionsclub-woerth-kandel.de/",
           "httpStatus": 200,
           "error": null,
-          "treffer": 6
+          "treffer": 0
         },
         {
           "url": "https://www.lionsclub-woerth-kandel.de/veranstaltungen",
           "httpStatus": 200,
           "error": null,
-          "treffer": 6
+          "treffer": 4
         }
       ],
       "pfad404": {
         "/": false,
         "/veranstaltungen": false
       },
-      "eventsSicher": 8,
-      "eventsReview": 4
+      "eventsSicher": 4,
+      "eventsReview": 0
     },
     {
       "slug": "xanten",
@@ -37317,24 +35976,6 @@
       "pfad404": {
         "/": false,
         "/termine": false
-      },
-      "eventsSicher": 0,
-      "eventsReview": 0
-    },
-    {
-      "slug": "zetel-friesische-wehde",
-      "clubName": "Lions Club Zetel-Friesische Wehde",
-      "urlStatus": "tot",
-      "seiten": [
-        {
-          "url": "https://www.lions-zetel.de/",
-          "httpStatus": null,
-          "error": "HTTP 403",
-          "treffer": 0
-        }
-      ],
-      "pfad404": {
-        "/": false
       },
       "eventsSicher": 0,
       "eventsReview": 0
@@ -37424,6 +36065,18 @@
       "seiten": [
         {
           "url": "https://www.lionsclub-uewe.de/",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 0
+        },
+        {
+          "url": "https://www.lionsclub-uewe.de/aktuelles",
+          "httpStatus": 200,
+          "error": null,
+          "treffer": 0
+        },
+        {
+          "url": "https://www.lionsclub-uewe.de/aktuelles/adventskalender-2026-verkaufsstellen",
           "httpStatus": 200,
           "error": null,
           "treffer": 0

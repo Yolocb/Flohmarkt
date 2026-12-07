@@ -1,113 +1,5 @@
 [
   {
-    "id": "578a42a749f3",
-    "clubName": "Lions Club Unna Via Regis",
-    "clubUrl": "https://www.viaregis.de",
-    "ort": "Unna Via Regis",
-    "bundesland": "",
-    "districtName": "Westfalen-Ruhr",
-    "titel": "Bücherbasar Unna Via Regis",
-    "eventType": "buecherbasar",
-    "datumStart": "2026-09-04",
-    "datumEnd": "2026-09-04",
-    "uhrzeit": "",
-    "status": "kommend",
-    "veranstaltungsort": "",
-    "adresse": "",
-    "beschreibung": "News Die Bücher-Sammelstelle ist geschlossen . Das Lager ist voll, wir nehmen für dieses Jahr keine Bücher mehr an. Herzlichen Dank! Golfturnier 2026 23. August 2026 Weiterlesen Büchermarkt Start: 04.09.2026 Weiterlesen ...",
-    "quelleUrl": "https://www.viaregis.de/",
-    "rawDateText": "04.09.2026",
-    "matchedKeywords": [
-      "Buechermarkt"
-    ],
-    "confidenceScore": 1.0,
-    "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-07-24T22:30:41",
-    "manuellGeprueft": true
-  },
-  {
-    "id": "9806b9709fb9",
-    "clubName": "Lions Club Kamen-Westfalen",
-    "clubUrl": "https://www.lions-kamen.de",
-    "ort": "Kamen-Westfalen",
-    "bundesland": "",
-    "districtName": "Westfalen-Ruhr",
-    "titel": "Bücherbasar Kamen-Westfalen",
-    "eventType": "buecherbasar",
-    "datumStart": "2026-09-05",
-    "datumEnd": "2026-09-05",
-    "uhrzeit": "11:00",
-    "status": "kommend",
-    "veranstaltungsort": "",
-    "adresse": "",
-    "beschreibung": "Aktuell: Wir freuen uns über Ihre Bücherspenden, diese nehmen wir gerne an folgenden Terminen an. Ort: Hauptschule Kamen, Am Koppelteich 16, 59174 Kamen (Anfahrt) Nächste Termine: 05.09.2026 in der Zeit von 11:00 bis 13:...",
-    "quelleUrl": "https://www.lions-kamen.de/",
-    "rawDateText": "05.09.2026",
-    "matchedKeywords": [
-      "Buechermarkt",
-      "Termine"
-    ],
-    "confidenceScore": 1.0,
-    "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-07-24T22:02:40",
-    "manuellGeprueft": true
-  },
-  {
-    "id": "cce9077dbeae",
-    "clubName": "Lions Club Bad Tölz",
-    "clubUrl": "https://www.lc-bad-toelz.de",
-    "ort": "Bad Tölz",
-    "bundesland": "Bayern",
-    "districtName": "Bayern-Süd",
-    "titel": "Büchermarkt Bad Tölz",
-    "eventType": "buecherbasar",
-    "datumStart": "2026-09-05",
-    "datumEnd": "2026-09-05",
-    "uhrzeit": "10:00",
-    "status": "kommend",
-    "veranstaltungsort": "",
-    "adresse": "",
-    "beschreibung": "Büchermarkt des Lions Club Bad Tölz, immer von 10:00-12:00 Uhr.",
-    "quelleUrl": "https://www.lc-bad-toelz.de/activities/buechermarkt/",
-    "rawDateText": "5. September 2026",
-    "matchedKeywords": [
-      "Buechermarkt",
-      "Termine"
-    ],
-    "confidenceScore": 1.0,
-    "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-07-25T18:45:07",
-    "manuellGeprueft": true
-  },
-  {
-    "id": "4352758cd80f",
-    "clubName": "Lions Club Sulinger Land",
-    "clubUrl": "https://www.lcsl.de",
-    "ort": "Sulinger Land",
-    "bundesland": "",
-    "districtName": "Niedersachsen-Bremen",
-    "titel": "Bücherbasar Sulinger Land",
-    "eventType": "buecherbasar",
-    "datumStart": "2026-09-05",
-    "datumEnd": "2026-09-05",
-    "uhrzeit": "12:00",
-    "status": "kommend",
-    "veranstaltungsort": "",
-    "adresse": "",
-    "beschreibung": "Bücherbasar jeden 1. Samstag im Monat, Bücher für einen guten Zweck.",
-    "quelleUrl": "https://www.lcsl.de/",
-    "rawDateText": "Jeden 1. Samstag",
-    "matchedKeywords": [
-      "Buecherbasar",
-      "Basar",
-      "Termine"
-    ],
-    "confidenceScore": 1.0,
-    "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-07-25T20:23:50",
-    "manuellGeprueft": true
-  },
-  {
     "id": "c1c54bc2278b",
     "clubName": "Lions Club Leutkirch",
     "clubUrl": "https://leutkirch.lions.de",
@@ -437,56 +329,6 @@
     "manuellGeprueft": true
   },
   {
-    "id": "94983e1f365d",
-    "clubName": "Lions Club Freiburg-Aurora",
-    "clubUrl": "https://lions-freiburg.de",
-    "ort": "Freiburg",
-    "bundesland": "Baden-Wuerttemberg",
-    "districtName": "Süd-West",
-    "titel": "Flohmarkt in Freiburg",
-    "eventType": "flohmarkt",
-    "datumStart": "2026-12-04",
-    "datumEnd": "2026-12-04",
-    "uhrzeit": "19:00",
-    "status": "kommend",
-    "veranstaltungsort": "",
-    "adresse": "",
-    "beschreibung": "Großer Benefizmarkt des Lions Förderverein Freiburg-Aurora e. V. am 04.+05.12.2026 Freiburg-Aurora | 10. August 2026 Bücher, Spiele, Puzzles, jede Menge Weihnachtsdeko, uvm. für den guten Zweck am Freitag, den 04.12. und...",
-    "quelleUrl": "https://lions-freiburg.de/",
-    "rawDateText": "04. Dezember 2026",
-    "matchedKeywords": [
-      "Flohmarkt"
-    ],
-    "confidenceScore": 1.0,
-    "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T16:58:24"
-  },
-  {
-    "id": "deb22e21a70a",
-    "clubName": "Lions Club Freiburg-Aurora",
-    "clubUrl": "https://freiburg-aurora.lions.de",
-    "ort": "Freiburg-Aurora",
-    "bundesland": "Baden-Wuerttemberg",
-    "districtName": "Süd-West",
-    "titel": "Flohmarkt in Freiburg-Aurora",
-    "eventType": "flohmarkt",
-    "datumStart": "2026-12-04",
-    "datumEnd": "2026-12-04",
-    "uhrzeit": "19:00",
-    "status": "kommend",
-    "veranstaltungsort": "",
-    "adresse": "",
-    "beschreibung": "Großer Benefizmarkt des Lions Förderverein Freiburg-Aurora e. V. am 04.+05.12.2026 Freiburg-Aurora | 10. August 2026 Bücher, Spiele, Puzzles, jede Menge Weihnachtsdeko, uvm. für den guten Zweck am Freitag, den 04.12. und...",
-    "quelleUrl": "https://freiburg-aurora.lions.de/",
-    "rawDateText": "04. Dezember 2026",
-    "matchedKeywords": [
-      "Flohmarkt"
-    ],
-    "confidenceScore": 1.0,
-    "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T17:03:27"
-  },
-  {
     "id": "84397ef1cd2f",
     "clubName": "Lions Club Sulinger Land",
     "clubUrl": "https://www.lcsl.de",
@@ -515,54 +357,30 @@
     "manuellGeprueft": true
   },
   {
-    "id": "4370fecc2413",
-    "clubName": "Lions Club Freiburg-Aurora",
-    "clubUrl": "https://lions-freiburg.de",
-    "ort": "Freiburg",
-    "bundesland": "Baden-Wuerttemberg",
-    "districtName": "Süd-West",
-    "titel": "Flohmarkt in Freiburg",
-    "eventType": "flohmarkt",
-    "datumStart": "2026-12-05",
-    "datumEnd": "2026-12-05",
-    "uhrzeit": "19:00",
+    "id": "ea8ab174bb4f",
+    "clubName": "Lions Club Mayen",
+    "clubUrl": "https://mayen.lions.de",
+    "ort": "Mayen",
+    "bundesland": "",
+    "districtName": "Mitte-Süd",
+    "titel": "Buecherbasar in Mayen",
+    "eventType": "buecherbasar",
+    "datumStart": "2026-12-07",
+    "datumEnd": "2026-12-07",
+    "uhrzeit": "",
     "status": "kommend",
     "veranstaltungsort": "",
     "adresse": "",
-    "beschreibung": "Großer Benefizmarkt des Lions Förderverein Freiburg-Aurora e. V. am 04.+05.12.2026 Freiburg-Aurora | 10. August 2026 Bücher, Spiele, Puzzles, jede Menge Weihnachtsdeko, uvm. für den guten Zweck am Freitag, den 04.12. und...",
-    "quelleUrl": "https://lions-freiburg.de/",
-    "rawDateText": "05.12.2026",
+    "beschreibung": "Home - Lions Mayen Header Lions Club Mayen Lions Club Mayen Eine Gemeinschaft engagierter Menschen der Region Startseite Überschrift Clubaktivitäten Asset-Herausgeber Lions Mayen Winterpause beim Lions Bücherbasar Stefan...",
+    "quelleUrl": "https://mayen.lions.de/",
+    "rawDateText": "07. Dezember 2026",
     "matchedKeywords": [
-      "Flohmarkt"
+      "Buecherbasar",
+      "Basar"
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T16:58:24"
-  },
-  {
-    "id": "988c6f9550ec",
-    "clubName": "Lions Club Freiburg-Aurora",
-    "clubUrl": "https://freiburg-aurora.lions.de",
-    "ort": "Freiburg-Aurora",
-    "bundesland": "Baden-Wuerttemberg",
-    "districtName": "Süd-West",
-    "titel": "Flohmarkt in Freiburg-Aurora",
-    "eventType": "flohmarkt",
-    "datumStart": "2026-12-05",
-    "datumEnd": "2026-12-05",
-    "uhrzeit": "19:00",
-    "status": "kommend",
-    "veranstaltungsort": "",
-    "adresse": "",
-    "beschreibung": "Großer Benefizmarkt des Lions Förderverein Freiburg-Aurora e. V. am 04.+05.12.2026 Freiburg-Aurora | 10. August 2026 Bücher, Spiele, Puzzles, jede Menge Weihnachtsdeko, uvm. für den guten Zweck am Freitag, den 04.12. und...",
-    "quelleUrl": "https://freiburg-aurora.lions.de/",
-    "rawDateText": "05.12.2026",
-    "matchedKeywords": [
-      "Flohmarkt"
-    ],
-    "confidenceScore": 1.0,
-    "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T17:03:27"
+    "lastChecked": "2026-12-07T18:28:16"
   },
   {
     "id": "e71f75e2ad05",
@@ -587,7 +405,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T17:29:21"
+    "lastChecked": "2026-12-07T17:34:29"
   },
   {
     "id": "72df022c8332",
@@ -643,7 +461,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T18:47:30"
+    "lastChecked": "2026-12-07T18:49:02"
   },
   {
     "id": "df161f71f1ef",
@@ -669,7 +487,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T17:16:30"
+    "lastChecked": "2026-12-07T17:21:37"
   },
   {
     "id": "8270f623f079",
@@ -694,7 +512,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T18:48:37"
+    "lastChecked": "2026-12-07T18:50:15"
   },
   {
     "id": "b24080d58ee3",
@@ -749,7 +567,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T18:39:38"
+    "lastChecked": "2026-12-07T18:41:17"
   },
   {
     "id": "4cef38bdd4ff",
@@ -774,7 +592,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T17:29:21"
+    "lastChecked": "2026-12-07T17:34:29"
   },
   {
     "id": "e1243966a219",
@@ -800,7 +618,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T17:16:30"
+    "lastChecked": "2026-12-07T17:21:37"
   },
   {
     "id": "de5df3a32e6f",
@@ -827,7 +645,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T18:47:30"
+    "lastChecked": "2026-12-07T18:49:02"
   },
   {
     "id": "76cc0af4f482",
@@ -853,7 +671,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T18:48:17"
+    "lastChecked": "2026-12-07T18:49:56"
   },
   {
     "id": "5e9dc3099a62",
@@ -866,11 +684,11 @@
     "eventType": "buecherbasar",
     "datumStart": "2027-02-13",
     "datumEnd": "2027-02-13",
-    "uhrzeit": "22:00",
+    "uhrzeit": "18:00",
     "status": "kommend",
     "veranstaltungsort": "",
     "adresse": "",
-    "beschreibung": "Asset-Herausgeber Flensburg-Alexandra 5. Alexandra After-Work-Party Anja Holtgreve Cocktails und Musik am 19. November 2026 von 18.00 bis 22.00 Uhr in der C.ulturgutBAR in Flensburg-Weiche. Weiterlesen Veröffentlicht am ...",
+    "beschreibung": "Asset-Herausgeber Flensburg-Alexandra 5. Alexandra After-Work-Party Anja Holtgreve Unter dem Motto „Cocktails und Musik“ fand im November 2026 die 5. Alexandra After-Work-Party in der C.ulturgutBAR in Flensburg-Weiche st...",
     "quelleUrl": "https://flensburg-alexandra.lions.de/",
     "rawDateText": "13. Februar 2027",
     "matchedKeywords": [
@@ -878,7 +696,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T17:58:01"
+    "lastChecked": "2026-12-07T18:02:06"
   },
   {
     "id": "4c3c9cac6659",
@@ -906,7 +724,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T18:39:38"
+    "lastChecked": "2026-12-07T18:41:17"
   },
   {
     "id": "be96df408bcc",
@@ -923,15 +741,15 @@
     "status": "kommend",
     "veranstaltungsort": "",
     "adresse": "",
-    "beschreibung": "Skip to content Search for: Spendenkonto: LIONS Förderverein Wörth-Kandel E.V. Sparkasse Südpfalz IBAN: DE89 5485 0010 0000 0270 78 Neueste Beiträge Festakt 50 Jahre Adventskalender 2026 erhältlich Basar Sa. 27.02.2027 A...",
-    "quelleUrl": "https://www.lionsclub-woerth-kandel.de/",
+    "beschreibung": "Skip to content CONTENTS Search for: Spendenkonto: LIONS Förderverein Wörth-Kandel E.V. Sparkasse Südpfalz IBAN: DE89 5485 0010 0000 0270 78 Neueste Beiträge Rückblick: 50 Jahre Lions Club Wörth-Kandel Adventskalender 20...",
+    "quelleUrl": "https://www.lionsclub-woerth-kandel.de/veranstaltungen",
     "rawDateText": "27.02.2027",
     "matchedKeywords": [
       "Basar"
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T18:57:26"
+    "lastChecked": "2026-12-07T18:58:24"
   },
   {
     "id": "addfffa4ec05",
@@ -984,7 +802,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T18:15:09"
+    "lastChecked": "2026-12-07T18:18:15"
   },
   {
     "id": "41829668ca33",
@@ -1011,7 +829,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T18:47:30"
+    "lastChecked": "2026-12-07T18:49:02"
   },
   {
     "id": "3d80f0d9f172",
@@ -1036,7 +854,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T17:29:21"
+    "lastChecked": "2026-12-07T17:34:29"
   },
   {
     "id": "03af7d66b6d9",
@@ -1064,7 +882,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T18:39:38"
+    "lastChecked": "2026-12-07T18:41:17"
   },
   {
     "id": "de0c24dbf913",
@@ -1091,7 +909,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T18:47:30"
+    "lastChecked": "2026-12-07T18:49:02"
   },
   {
     "id": "6d6adcd11bc5",
@@ -1116,7 +934,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T17:12:12"
+    "lastChecked": "2026-12-07T17:17:28"
   },
   {
     "id": "5e5dc9d52af0",
@@ -1141,7 +959,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T17:13:11"
+    "lastChecked": "2026-12-07T17:18:27"
   },
   {
     "id": "1a9e8c2a1cc2",
@@ -1169,7 +987,60 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T18:39:38"
+    "lastChecked": "2026-12-07T18:41:17"
+  },
+  {
+    "id": "6d656ceaca77",
+    "clubName": "Lions Club Sulinger Land",
+    "clubUrl": "https://www.lcsl.de",
+    "ort": "Sulinger Land",
+    "bundesland": "",
+    "districtName": "Niedersachsen-Bremen",
+    "titel": "Buecherbasar in Sulinger Land",
+    "eventType": "buecherbasar",
+    "datumStart": "2027-05-01",
+    "datumEnd": "2027-05-01",
+    "uhrzeit": "12:00",
+    "status": "kommend",
+    "veranstaltungsort": "",
+    "adresse": "",
+    "beschreibung": "Even Hands Can See Kunstausstellung von Horst W. Müller mehr erfahren Apfelsaft Nur so lange der Vorrat reicht. mehr erfahren Bücherbasar Jeden 1. Samstag im Monat Wir verkaufen Bücher für einen guten Zweck! DIE NÄCHSTEN...",
+    "quelleUrl": "https://www.lcsl.de/",
+    "rawDateText": "Jeden 1. Samstag",
+    "matchedKeywords": [
+      "Buecherbasar",
+      "Basar",
+      "Termine"
+    ],
+    "confidenceScore": 1.0,
+    "extractionMethod": "html_keyword_date_scan_v1",
+    "lastChecked": "2026-12-07T18:49:02"
+  },
+  {
+    "id": "c0f555494414",
+    "clubName": "Lions Club Mayen",
+    "clubUrl": "https://mayen.lions.de",
+    "ort": "Mayen",
+    "bundesland": "",
+    "districtName": "Mitte-Süd",
+    "titel": "Buecherbasar in Mayen",
+    "eventType": "buecherbasar",
+    "datumStart": "2027-05-07",
+    "datumEnd": "2027-05-07",
+    "uhrzeit": "13:00",
+    "status": "kommend",
+    "veranstaltungsort": "",
+    "adresse": "",
+    "beschreibung": "Lions Bücherbasar Einleitung Über den Bücherbasar Dank zahlreicher Bücherspenden aus der Bevölkerung ist es dem Lions Club Mayen möglich, mit mehr als 20.000 Büchern ein breites Spektrum deutscher und fremdsprachiger Lit...",
+    "quelleUrl": "https://mayen.lions.de/lions-b%C3%BCcherbasar",
+    "rawDateText": "7. Mai 2027",
+    "matchedKeywords": [
+      "Buecherbasar",
+      "Basar"
+    ],
+    "confidenceScore": 1.0,
+    "extractionMethod": "html_keyword_date_scan_v1",
+    "lastChecked": "2026-12-07T18:28:23"
   },
   {
     "id": "166cc8eea9d9",
@@ -1195,7 +1066,60 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T18:15:09"
+    "lastChecked": "2026-12-07T18:18:15"
+  },
+  {
+    "id": "0a5b7c7f8a49",
+    "clubName": "Lions Club Travemünde",
+    "clubUrl": "https://travemuende.lions.de",
+    "ort": "Travemünde",
+    "bundesland": "",
+    "districtName": "Nord",
+    "titel": "Flohmarkt in Travemünde",
+    "eventType": "flohmarkt",
+    "datumStart": "2027-05-13",
+    "datumEnd": "2027-05-13",
+    "uhrzeit": "15:00",
+    "status": "kommend",
+    "veranstaltungsort": "",
+    "adresse": "",
+    "beschreibung": "Lions Flohmarkt 2027 - Travemünde Save the Date - Lions Flohmarkt Travemünde 2027 Lions Flohmarkt Travemünde 2027 Nach dem Erfolg in 2026 wollen wir den Lions Flohmarkt auch in 2027 wieder durchführen. Termin Samstag, 15...",
+    "quelleUrl": "https://travemuende.lions.de/lions-flohmarkt-2027",
+    "rawDateText": "13. Mai 2027",
+    "matchedKeywords": [
+      "Flohmarkt"
+    ],
+    "confidenceScore": 1.0,
+    "extractionMethod": "html_keyword_date_scan_v1",
+    "lastChecked": "2026-12-07T18:49:55"
+  },
+  {
+    "id": "37ffe281a125",
+    "clubName": "Lions Club Remscheid",
+    "clubUrl": "https://remscheid.lions.de",
+    "ort": "Remscheid",
+    "bundesland": "",
+    "districtName": "Westfalen-Ruhr",
+    "titel": "Buecherbasar in Remscheid",
+    "eventType": "buecherbasar",
+    "datumStart": "2027-05-22",
+    "datumEnd": "2027-05-22",
+    "uhrzeit": "12:00",
+    "status": "kommend",
+    "veranstaltungsort": "",
+    "adresse": "",
+    "beschreibung": "Lions Bücherbasar Lions-Büchermarkt - Wir sammeln Ihre Bücher für den Guten Zweck! Wir sammeln Ihre ausgelesenen Bücher oder Vinyl-Schallplatten. Sie können Ihre ausgelesenen Bücher und auch Vinyl-Schallplatten (LPs) jed...",
+    "quelleUrl": "https://remscheid.lions.de/aktuell",
+    "rawDateText": "jeden vierten Samstag",
+    "matchedKeywords": [
+      "Buecherbasar",
+      "Buechermarkt",
+      "Basar",
+      "Termine"
+    ],
+    "confidenceScore": 1.0,
+    "extractionMethod": "html_keyword_date_scan_v1",
+    "lastChecked": "2026-12-07T18:41:17"
   },
   {
     "id": "748675709846",
@@ -1221,7 +1145,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-11-30T18:15:09"
+    "lastChecked": "2026-12-07T18:18:15"
   },
   {
     "id": "a53da81866b0",
