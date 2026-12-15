@@ -17298,7 +17298,10 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Mitte-Nord)."
+      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Mitte-Nord).",
+      "pfad404Count": {
+        "/aktivitaeten": 1
+      }
     },
     {
       "slug": "bad-homburg-weisser-turm",
@@ -45506,10 +45509,7 @@
       ],
       "enabledPaths": [
         "/",
-        "/veranstaltungen",
-        "/termine",
-        "/aktivitaeten",
-        "/projekte"
+        "/termine"
       ],
       "excludePaths": [
         "/impressum",
@@ -45532,12 +45532,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Rheinland-Nord).",
-      "totLaeufe": 3,
-      "pfad404Count": {
-        "/veranstaltungen": 1,
-        "/aktivitaeten": 1,
-        "/projekte": 1
-      }
+      "totLaeufe": 3
     },
     {
       "slug": "ratingen-ratinger-tor",
@@ -50466,7 +50461,10 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Mitte-Süd). | URL migriert 2026-09-21 auf lions.de (alt: https://www.lc-wachenheim.de, tot; via Health-Check bestaetigt)."
+      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Mitte-Süd). | URL migriert 2026-09-21 auf lions.de (alt: https://www.lc-wachenheim.de, tot; via Health-Check bestaetigt).",
+      "pfad404Count": {
+        "/projekte": 1
+      }
     },
     {
       "slug": "wahlstedt",

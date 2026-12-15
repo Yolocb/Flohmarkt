@@ -297,5 +297,31 @@
     "extractionMethod": "html_keyword_date_scan_v1",
     "lastChecked": "2026-07-25T20:23:50",
     "manuellGeprueft": true
+  },
+  {
+    "id": "c1c54bc2278b",
+    "clubName": "Lions Club Leutkirch",
+    "clubUrl": "https://leutkirch.lions.de",
+    "ort": "Leutkirch",
+    "bundesland": "Baden-Wuerttemberg",
+    "titel": "LIONS-Flohmarkt Leutkirch",
+    "eventType": "flohmarkt",
+    "datumStart": "2026-09-12",
+    "datumEnd": "2026-09-13",
+    "uhrzeit": "",
+    "status": "kommend",
+    "veranstaltungsort": "",
+    "adresse": "Leutkirch im Allgäu",
+    "beschreibung": "LIONS-Flohmarkt am Wochenende 12./13. September 2026 in Leutkirch im Allgäu.",
+    "quelleUrl": "https://leutkirch.lions.de/",
+    "rawDateText": "12./13. September 2026",
+    "matchedKeywords": [
+      "Flohmarkt"
+    ],
+    "confidenceScore": 1.0,
+    "extractionMethod": "html_keyword_date_scan_v1",
+    "manuellGeprueft": true,
+    "lastChecked": "2026-07-24T13:49:00",
+    "districtName": "Süd-Mitte"
   }
 ]

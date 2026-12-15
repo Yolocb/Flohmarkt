@@ -1,31 +1,5 @@
 [
   {
-    "id": "c1c54bc2278b",
-    "clubName": "Lions Club Leutkirch",
-    "clubUrl": "https://leutkirch.lions.de",
-    "ort": "Leutkirch",
-    "bundesland": "Baden-Wuerttemberg",
-    "titel": "LIONS-Flohmarkt Leutkirch",
-    "eventType": "flohmarkt",
-    "datumStart": "2026-09-12",
-    "datumEnd": "2026-09-13",
-    "uhrzeit": "",
-    "status": "kommend",
-    "veranstaltungsort": "",
-    "adresse": "Leutkirch im Allgäu",
-    "beschreibung": "LIONS-Flohmarkt am Wochenende 12./13. September 2026 in Leutkirch im Allgäu.",
-    "quelleUrl": "https://leutkirch.lions.de/",
-    "rawDateText": "12./13. September 2026",
-    "matchedKeywords": [
-      "Flohmarkt"
-    ],
-    "confidenceScore": 1.0,
-    "extractionMethod": "html_keyword_date_scan_v1",
-    "manuellGeprueft": true,
-    "lastChecked": "2026-07-24T13:49:00",
-    "districtName": "Süd-Mitte"
-  },
-  {
     "id": "b292adc875fe",
     "clubName": "Lions Club Flensburg-Alexandra",
     "clubUrl": "https://flensburg-alexandra.lions.de",
@@ -357,32 +331,6 @@
     "manuellGeprueft": true
   },
   {
-    "id": "ea8ab174bb4f",
-    "clubName": "Lions Club Mayen",
-    "clubUrl": "https://mayen.lions.de",
-    "ort": "Mayen",
-    "bundesland": "",
-    "districtName": "Mitte-Süd",
-    "titel": "Buecherbasar in Mayen",
-    "eventType": "buecherbasar",
-    "datumStart": "2026-12-07",
-    "datumEnd": "2026-12-07",
-    "uhrzeit": "",
-    "status": "kommend",
-    "veranstaltungsort": "",
-    "adresse": "",
-    "beschreibung": "Home - Lions Mayen Header Lions Club Mayen Lions Club Mayen Eine Gemeinschaft engagierter Menschen der Region Startseite Überschrift Clubaktivitäten Asset-Herausgeber Lions Mayen Winterpause beim Lions Bücherbasar Stefan...",
-    "quelleUrl": "https://mayen.lions.de/",
-    "rawDateText": "07. Dezember 2026",
-    "matchedKeywords": [
-      "Buecherbasar",
-      "Basar"
-    ],
-    "confidenceScore": 1.0,
-    "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:28:16"
-  },
-  {
     "id": "e71f75e2ad05",
     "clubName": "Lions Club Straubing",
     "clubUrl": "https://straubing.lions.de",
@@ -405,7 +353,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T17:34:29"
+    "lastChecked": "2026-12-14T23:14:31"
   },
   {
     "id": "72df022c8332",
@@ -461,7 +409,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:49:02"
+    "lastChecked": "2026-12-15T00:28:21"
   },
   {
     "id": "df161f71f1ef",
@@ -487,7 +435,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T17:21:37"
+    "lastChecked": "2026-12-14T23:02:14"
   },
   {
     "id": "8270f623f079",
@@ -512,7 +460,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:50:15"
+    "lastChecked": "2026-12-15T00:29:29"
   },
   {
     "id": "b24080d58ee3",
@@ -567,7 +515,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:41:17"
+    "lastChecked": "2026-12-15T00:21:16"
   },
   {
     "id": "4cef38bdd4ff",
@@ -592,7 +540,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T17:34:29"
+    "lastChecked": "2026-12-14T23:14:31"
   },
   {
     "id": "e1243966a219",
@@ -618,7 +566,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T17:21:37"
+    "lastChecked": "2026-12-14T23:02:14"
   },
   {
     "id": "de5df3a32e6f",
@@ -645,33 +593,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:49:02"
-  },
-  {
-    "id": "76cc0af4f482",
-    "clubName": "Lions Club Travemünde",
-    "clubUrl": "https://travemuende.lions.de",
-    "ort": "Travemünde",
-    "bundesland": "",
-    "districtName": "Nord",
-    "titel": "Flohmarkt in Travemünde",
-    "eventType": "flohmarkt",
-    "datumStart": "2027-02-06",
-    "datumEnd": "2027-02-06",
-    "uhrzeit": "18:00",
-    "status": "kommend",
-    "veranstaltungsort": "",
-    "adresse": "",
-    "beschreibung": "Benefizkonzert „Lübeck Pop Symphonics“ Benefizkonzert „Lübeck Pop Symphonics“ Auch für das Jahr 2027 konnten wir wieder die „Lübeck Pop Symphonics“ für ein Konzert In Travemünde gewinnen. Datum Samstag, 06. Februar 2027 ...",
-    "quelleUrl": "https://travemuende.lions.de/termine1",
-    "rawDateText": "06. Februar 2027",
-    "matchedKeywords": [
-      "Flohmarkt",
-      "Termine"
-    ],
-    "confidenceScore": 1.0,
-    "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:49:56"
+    "lastChecked": "2026-12-15T00:28:21"
   },
   {
     "id": "5e9dc3099a62",
@@ -688,7 +610,7 @@
     "status": "kommend",
     "veranstaltungsort": "",
     "adresse": "",
-    "beschreibung": "Asset-Herausgeber Flensburg-Alexandra 5. Alexandra After-Work-Party Anja Holtgreve Unter dem Motto „Cocktails und Musik“ fand im November 2026 die 5. Alexandra After-Work-Party in der C.ulturgutBAR in Flensburg-Weiche st...",
+    "beschreibung": "Flensburg-Alexandra Schmökern ohne Limit! Anja Holtgreve Unser nächster Lions Büchermarkt findet am Samstag, den 13. Februar 2027 von 9.00 bis 18.00 Uhr im Citti Park statt. Weiterlesen Veröffentlicht am 19. März 2023",
     "quelleUrl": "https://flensburg-alexandra.lions.de/",
     "rawDateText": "13. Februar 2027",
     "matchedKeywords": [
@@ -696,7 +618,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:02:06"
+    "lastChecked": "2026-12-14T23:41:02"
   },
   {
     "id": "4c3c9cac6659",
@@ -724,7 +646,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:41:17"
+    "lastChecked": "2026-12-15T00:21:16"
   },
   {
     "id": "be96df408bcc",
@@ -749,7 +671,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:58:24"
+    "lastChecked": "2026-12-15T00:37:30"
   },
   {
     "id": "addfffa4ec05",
@@ -802,7 +724,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:18:15"
+    "lastChecked": "2026-12-14T23:57:26"
   },
   {
     "id": "41829668ca33",
@@ -829,7 +751,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:49:02"
+    "lastChecked": "2026-12-15T00:28:21"
   },
   {
     "id": "3d80f0d9f172",
@@ -854,7 +776,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T17:34:29"
+    "lastChecked": "2026-12-14T23:14:31"
   },
   {
     "id": "03af7d66b6d9",
@@ -882,7 +804,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:41:17"
+    "lastChecked": "2026-12-15T00:21:16"
   },
   {
     "id": "de0c24dbf913",
@@ -909,7 +831,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:49:02"
+    "lastChecked": "2026-12-15T00:28:21"
   },
   {
     "id": "6d6adcd11bc5",
@@ -934,7 +856,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T17:17:28"
+    "lastChecked": "2026-12-14T22:58:01"
   },
   {
     "id": "5e5dc9d52af0",
@@ -959,7 +881,7 @@
     ],
     "confidenceScore": 0.95,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T17:18:27"
+    "lastChecked": "2026-12-14T22:59:04"
   },
   {
     "id": "1a9e8c2a1cc2",
@@ -987,7 +909,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:41:17"
+    "lastChecked": "2026-12-15T00:21:16"
   },
   {
     "id": "6d656ceaca77",
@@ -1014,7 +936,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:49:02"
+    "lastChecked": "2026-12-15T00:28:21"
   },
   {
     "id": "c0f555494414",
@@ -1040,7 +962,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:28:23"
+    "lastChecked": "2026-12-15T00:08:14"
   },
   {
     "id": "166cc8eea9d9",
@@ -1066,7 +988,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:18:15"
+    "lastChecked": "2026-12-14T23:57:26"
   },
   {
     "id": "0a5b7c7f8a49",
@@ -1091,7 +1013,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:49:55"
+    "lastChecked": "2026-12-15T00:29:09"
   },
   {
     "id": "37ffe281a125",
@@ -1119,7 +1041,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:41:17"
+    "lastChecked": "2026-12-15T00:21:16"
   },
   {
     "id": "748675709846",
@@ -1145,7 +1067,7 @@
     ],
     "confidenceScore": 1.0,
     "extractionMethod": "html_keyword_date_scan_v1",
-    "lastChecked": "2026-12-07T18:18:15"
+    "lastChecked": "2026-12-14T23:57:26"
   },
   {
     "id": "a53da81866b0",
