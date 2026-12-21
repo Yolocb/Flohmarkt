@@ -323,5 +323,57 @@
     "manuellGeprueft": true,
     "lastChecked": "2026-07-24T13:49:00",
     "districtName": "Süd-Mitte"
+  },
+  {
+    "id": "b292adc875fe",
+    "clubName": "Lions Club Flensburg-Alexandra",
+    "clubUrl": "https://flensburg-alexandra.lions.de",
+    "ort": "Flensburg-Alexandra",
+    "bundesland": "",
+    "districtName": "Nord",
+    "titel": "Bücherbasar Flensburg-Alexandra",
+    "eventType": "buecherbasar",
+    "datumStart": "2026-09-19",
+    "datumEnd": "2026-09-19",
+    "uhrzeit": "18:00",
+    "status": "kommend",
+    "veranstaltungsort": "",
+    "adresse": "",
+    "beschreibung": "Flensburg-Alexandra Schmökern ohne Limit! Anja Holtgreve Unser nächster Lions Büchermarkt findet am Samstag, den 19. September 2026 von 9.00 bis 18.00 Uhr im Citti Park statt. Weiterlesen Veröffentlicht am 19. März 2023",
+    "quelleUrl": "https://flensburg-alexandra.lions.de/",
+    "rawDateText": "19. September 2026",
+    "matchedKeywords": [
+      "Buechermarkt"
+    ],
+    "confidenceScore": 1.0,
+    "extractionMethod": "html_keyword_date_scan_v1",
+    "lastChecked": "2026-07-24T21:47:43",
+    "manuellGeprueft": true
+  },
+  {
+    "id": "0139f97a3c34",
+    "clubName": "Lions Club Rüsselsheim Cosmopolitan",
+    "clubUrl": "http://www.lions-ruesselsheim-cosmopolitan.de",
+    "ort": "Rüsselsheim Cosmopolitan",
+    "bundesland": "",
+    "districtName": "Mitte-Süd",
+    "titel": "Flohmarkt Rüsselsheim Cosmopolitan",
+    "eventType": "flohmarkt",
+    "datumStart": "2026-09-20",
+    "datumEnd": "2026-09-20",
+    "uhrzeit": "",
+    "status": "kommend",
+    "veranstaltungsort": "",
+    "adresse": "",
+    "beschreibung": "20.09.2026: Flohmarkt „An den Opelvillen” Ludwig-Dörfler-Allee Rüsselsheim",
+    "quelleUrl": "http://www.lions-ruesselsheim-cosmopolitan.de/",
+    "rawDateText": "20.09.2026",
+    "matchedKeywords": [
+      "Flohmarkt"
+    ],
+    "confidenceScore": 1.0,
+    "extractionMethod": "html_keyword_date_scan_v1",
+    "lastChecked": "2026-07-24T22:24:52",
+    "manuellGeprueft": true
   }
 ]
