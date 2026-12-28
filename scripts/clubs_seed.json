@@ -18798,7 +18798,12 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Ost-Nord)."
+      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Ost-Nord).",
+      "pfad404Count": {
+        "/veranstaltungen": 1,
+        "/termine": 1,
+        "/aktivitaeten": 1
+      }
     },
     {
       "slug": "berlin-leipziger-platz",
