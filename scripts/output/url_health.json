@@ -1,81 +1,7 @@
 {
-  "zeitstempel": "2026-12-01T23:27:16",
-  "geprueft": 1112,
-  "deaktiviert": [
-    "giengen-heidenheim",
-    "heidelberg-campus",
-    "heidelberg-palatina",
-    "tuttlingen",
-    "villingen-schwenningen-mitte",
-    "aischgrund",
-    "augsburg-raetia",
-    "bad-neustadt",
-    "bayreuth-thiergarten",
-    "fuessen-allgaeu",
-    "herzogenaurach",
-    "murnau-staffelsee",
-    "muenchen",
-    "muenchen-cuvilli-s",
-    "muenchen-isartal",
-    "muenchen-marienplatz",
-    "muenchen-opera",
-    "nuernberg-kaiserburg",
-    "starnberg",
-    "aachen-dreilaendereck",
-    "altenburg",
-    "bad-arolsen",
-    "bad-duerkheim",
-    "beckum-ahlen",
-    "berlin-europa-center",
-    "berlin-next",
-    "berlin-wuhletal",
-    "bielefeld-leineweber",
-    "braunschweig-dankwarderode",
-    "bremen-unterweser",
-    "bremen-wuemme",
-    "burgdorf-isernhagen",
-    "buende",
-    "dillenburg",
-    "dorsten-wulfen",
-    "dortmund-reinoldus",
-    "dueren",
-    "essen-sententia",
-    "essen-stadtwald",
-    "flensburg-schiffbruecke",
-    "frankfurt-eschenheimer-turm",
-    "freital",
-    "goslar-unitas-mundi",
-    "greiz",
-    "hanau",
-    "hattersheim-kriftel",
-    "herford-radewiga",
-    "hofheim-rhein-main",
-    "krefeld-niederrhein",
-    "koeln-vitellius",
-    "langeoog",
-    "leipzig-leipziger-ring",
-    "leverkusen-rhenania",
-    "limbach-oberfrohna-johann-esche",
-    "luebeck-trave",
-    "lueneburg-ilmenau",
-    "ms-deutschland",
-    "mainz-schoenborn",
-    "oberhausen",
-    "oldenburg-willa-thorade",
-    "querfurt",
-    "rimbach-weschnitztal",
-    "saarbruecken-st-johann",
-    "schwerin",
-    "seesen-osterode-roswitha-von-gandersheim",
-    "stormarn",
-    "sulzbach-am-taunus",
-    "vallendar",
-    "verl",
-    "voreifel",
-    "wandlitz-barnimerland",
-    "warendorf",
-    "zetel-friesische-wehde"
-  ],
+  "zeitstempel": "2027-01-01T13:31:22",
+  "geprueft": 1039,
+  "deaktiviert": [],
   "ergebnisse": [
     {
       "slug": "heilbronn",
@@ -555,15 +481,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "giengen-heidenheim",
-      "clubName": "Lions Club Giengen-Heidenheim",
-      "clubUrl": "https://www.lions-clubs.de/giengen-heidenheim",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-clubs.de', port=443): Max retries exceeded with url: /giengen-heidenheim (Caused by NewConnectionError(\"HTTPSConnection(host='www.lions-clubs.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "goeppingen",
       "clubName": "Lions Club Göppingen",
       "clubUrl": "http://www.lions-goeppingen.de",
@@ -582,15 +499,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "heidelberg-campus",
-      "clubName": "Lions Club Heidelberg Campus",
-      "clubUrl": "https://www.lions-campus.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "heidelberg-mittlere-bergstrasse",
       "clubName": "Lions Club Heidelberg Mittlere Bergstrasse",
       "clubUrl": "https://lions-heidelberg-mb.de",
@@ -606,15 +514,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "heidelberg-palatina",
-      "clubName": "Lions Club Heidelberg-Palatina",
-      "clubUrl": "https://www.lc-hdp.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
       "vorschlagUrl": null
     },
     {
@@ -756,9 +655,9 @@
       "slug": "karlsruhe-fidelitas",
       "clubName": "Lions Club Karlsruhe-Fidelitas",
       "clubUrl": "https://www.lc-ka-fidelitas.de",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null,
+      "status": "tot",
+      "httpStatus": null,
+      "error": "SSL-Fallback: SSLError",
       "vorschlagUrl": null
     },
     {
@@ -1089,10 +988,10 @@
       "slug": "ostalb-ipf",
       "clubName": "Lions Club Ostalb-Ipf",
       "clubUrl": "https://www.lions-ostalb-ipf.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.lions-ostalb-ipf.de', port=443): Read timed out. (read timeout=8)",
-      "vorschlagUrl": "https://ostalb-ipf.lions.de"
+      "status": "ok",
+      "httpStatus": 200,
+      "error": null,
+      "vorschlagUrl": null
     },
     {
       "slug": "pforzheim-2",
@@ -1293,15 +1192,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "tuttlingen",
-      "clubName": "Lions Club Tuttlingen",
-      "clubUrl": "https://www.tuttlingen.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.tuttlingen.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.tuttlingen.lions.de', port=443): Failed to resolve 'www.tuttlingen.lions.de' ([Errno -2] Name or service not known)\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "tuebingen",
       "clubName": "Lions Club Tübingen",
       "clubUrl": "https://tuebingen.lions.de",
@@ -1335,15 +1225,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "villingen-schwenningen-mitte",
-      "clubName": "Lions Club Villingen-Schwenningen Mitte",
-      "clubUrl": "https://www.lc-vs-mitte.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.lc-vs-mitte.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lc-vs-mitte.de', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
       "vorschlagUrl": null
     },
     {
@@ -1452,15 +1333,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "aischgrund",
-      "clubName": "Lions Club Aischgrund",
-      "clubUrl": "https://www.lc-aischgrund.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
       "vorschlagUrl": null
     },
     {
@@ -1590,15 +1462,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "augsburg-raetia",
-      "clubName": "Lions Club Augsburg-Raetia",
-      "clubUrl": "https://www.lions-raetia.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "bad-aibling-mangfalltal",
       "clubName": "Lions Club Bad Aibling-Mangfalltal",
       "clubUrl": "https://www.lions-badaibling.de",
@@ -1623,15 +1486,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "bad-neustadt",
-      "clubName": "Lions Club Bad Neustadt",
-      "clubUrl": "https://www.lions-bad-neustadt.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-bad-neustadt.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lions-bad-neustadt.de', port=443): Failed to resolve 'www.lions-bad-neustadt.de' ([Errno -2] Name or service not known)\"))",
       "vorschlagUrl": null
     },
     {
@@ -1695,15 +1549,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "bayreuth-thiergarten",
-      "clubName": "Lions Club Bayreuth-Thiergarten",
-      "clubUrl": "https://www.bayreuth-thiergarten.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.bayreuth-thiergarten.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.bayreuth-thiergarten.lions.de', port=443): Failed to resolve 'www.bayreuth-thiergarten.lions.de' ([Errno -2] Name or service not known)\"))",
       "vorschlagUrl": null
     },
     {
@@ -1941,15 +1786,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "fuessen-allgaeu",
-      "clubName": "Lions Club Füssen Allgäu",
-      "clubUrl": "https://www.lions-fuessen.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "garmisch-partenkirchen",
       "clubName": "Lions Club Garmisch-Partenkirchen",
       "clubUrl": "https://www.lions-gap.de",
@@ -2046,15 +1882,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "herzogenaurach",
-      "clubName": "Lions Club Herzogenaurach",
-      "clubUrl": "https://www.Lions-Club-Herzogenaurach.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-club-herzogenaurach.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lions-club-herzogenaurach.de', port=443): Failed to resolve 'www.lions-club-herzogenaurach.de' ([Errno -2] Name or service not known)\"))",
       "vorschlagUrl": null
     },
     {
@@ -2301,30 +2128,12 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "murnau-staffelsee",
-      "clubName": "Lions Club Murnau-Staffelsee",
-      "clubUrl": "https://www.lionsclub-murnau.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "muenchen",
-      "clubName": "Lions Club München",
-      "clubUrl": "https://www.lions-club-münchen.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "muenchen-bergblick",
       "clubName": "Lions Club München Bergblick",
       "clubUrl": "https://www.instagram.com/lionsclubmuenchenbergblick?igsh=dDEzdWM3dnhzZmJ4",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 429",
+      "status": "ok",
+      "httpStatus": 200,
+      "error": null,
       "vorschlagUrl": null
     },
     {
@@ -2373,15 +2182,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "muenchen-cuvilli-s",
-      "clubName": "Lions Club München-Cuvilliés",
-      "clubUrl": "https://www.lc-cuvillies.org",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 404",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "muenchen-friedensengel",
       "clubName": "Lions Club München-Friedensengel",
       "clubUrl": "https://lions-friedensengel.de",
@@ -2418,15 +2218,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "muenchen-isartal",
-      "clubName": "Lions Club München-Isartal",
-      "clubUrl": "https://www.lc-muenchen-isartal.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "muenchen-karl-valentin",
       "clubName": "Lions Club München-Karl Valentin",
       "clubUrl": "https://www.lions-club-muenchen-karl-valentin.com",
@@ -2454,15 +2245,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "muenchen-marienplatz",
-      "clubName": "Lions Club München-Marienplatz",
-      "clubUrl": "https://www.LCMuenchen-Marienplatz.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 403",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "muenchen-metropolitan",
       "clubName": "Lions Club München-Metropolitan",
       "clubUrl": "https://www.lionsclub-metropolitan.de",
@@ -2487,15 +2269,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "muenchen-opera",
-      "clubName": "Lions Club München-Opera",
-      "clubUrl": "https://www.muenchen-opera.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.muenchen-opera.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.muenchen-opera.lions.de', port=443): Failed to resolve 'www.muenchen-opera.lions.de' ([Errno -2] Name or service not known)\"))",
       "vorschlagUrl": null
     },
     {
@@ -2613,15 +2386,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "nuernberg-kaiserburg",
-      "clubName": "Lions Club Nürnberg-Kaiserburg",
-      "clubUrl": "https://www.LCKaiserburg.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
       "vorschlagUrl": null
     },
     {
@@ -2841,15 +2605,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "starnberg",
-      "clubName": "Lions Club Starnberg",
-      "clubUrl": "https://www.starnberg.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.starnberg.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.starnberg.lions.de', port=443): Failed to resolve 'www.starnberg.lions.de' ([Errno -2] Name or service not known)\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "starnberger-see-ludwig-ii",
       "clubName": "Lions Club Starnberger See-Ludwig II",
       "clubUrl": "https://www.lions-ludwigii.de",
@@ -2988,10 +2743,10 @@
       "slug": "zirndorf",
       "clubName": "Lions Club Zirndorf",
       "clubUrl": "https://www.lions-zirndorf.de",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null,
-      "vorschlagUrl": null
+      "status": "tot",
+      "httpStatus": null,
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.lions-zirndorf.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lions-zirndorf.de', port=443) at 0x7feddc565910>, 'Connection to www.lions-zirndorf.de timed out. (connect timeout=8)'))",
+      "vorschlagUrl": "https://zirndorf.lions.de"
     },
     {
       "slug": "zirndorf-franconia",
@@ -3066,15 +2821,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "aachen-dreilaendereck",
-      "clubName": "Lions Club Aachen-Dreiländereck",
-      "clubUrl": "https://www.lions-dreilaendereck.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-dreilaendereck.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lions-dreilaendereck.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "aachen-kaiserpfalz",
       "clubName": "Lions Club Aachen-Kaiserpfalz",
       "clubUrl": "https://www.lions-aachen-kaiserpfalz.de",
@@ -3108,15 +2854,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "altenburg",
-      "clubName": "Lions Club Altenburg",
-      "clubUrl": "https://www.lions-altenburg.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 403",
       "vorschlagUrl": null
     },
     {
@@ -3228,15 +2965,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "bad-arolsen",
-      "clubName": "Lions Club Bad Arolsen",
-      "clubUrl": "https://www.lions-club-bad-arolsen.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "bad-bergzabern",
       "clubName": "Lions Club Bad Bergzabern",
       "clubUrl": "https://www.lions-bad-bergzabern.de",
@@ -3252,15 +2980,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "bad-duerkheim",
-      "clubName": "Lions Club Bad Dürkheim",
-      "clubUrl": "https://www.lionsclub-badduerkheim.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "TooManyRedirects: Exceeded 30 redirects.",
       "vorschlagUrl": null
     },
     {
@@ -3453,21 +3172,12 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "beckum-ahlen",
-      "clubName": "Lions Club Beckum-Ahlen",
-      "clubUrl": "https://www.lc-beckum-ahlen.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "bensberg-koenigsforst",
       "clubName": "Lions Club Bensberg-Königsforst",
       "clubUrl": "https://www.lc-bensberg.de",
       "status": "tot",
       "httpStatus": null,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.lc-bensberg.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lc-bensberg.de', port=443) at 0x7bec80324b90>, 'Connection to www.lc-bensberg.de timed out. (connect timeout=8)'))",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.lc-bensberg.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lc-bensberg.de', port=443): Failed to resolve 'www.lc-bensberg.de' ([Errno -2] Name or service not known)\"))",
       "vorschlagUrl": "https://bensberg-koenigsforst.lions.de"
     },
     {
@@ -3543,15 +3253,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "berlin-europa-center",
-      "clubName": "Lions Club Berlin-Europa-Center",
-      "clubUrl": "https://www.lions-europacenter.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-europacenter.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lions-europacenter.de', port=443): Failed to resolve 'www.lions-europacenter.de' ([Errno -2] Name or service not known)\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "berlin-gendarmenmarkt",
       "clubName": "Lions Club Berlin-Gendarmenmarkt",
       "clubUrl": "https://berlin-gendarmenmarkt.lions.de",
@@ -3612,15 +3313,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "berlin-next",
-      "clubName": "Lions Club Berlin-NEXT",
-      "clubUrl": "https://www.lcbn.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.lcbn.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lcbn.de', port=443) at 0x7bec801660f0>, 'Connection to www.lcbn.de timed out. (connect timeout=8)'))",
       "vorschlagUrl": null
     },
     {
@@ -3696,15 +3388,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "berlin-wuhletal",
-      "clubName": "Lions Club Berlin-Wuhletal",
-      "clubUrl": "https://www.berlin-wuhletal.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.berlin-wuhletal.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.berlin-wuhletal.lions.de', port=443): Failed to resolve 'www.berlin-wuhletal.lions.de' ([Errno -2] Name or service not known)\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "berliner-ring",
       "clubName": "Lions Club Berliner Ring",
       "clubUrl": "https://berliner-ring.lions.de",
@@ -3747,15 +3430,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "bielefeld-leineweber",
-      "clubName": "Lions Club Bielefeld Leineweber",
-      "clubUrl": "https://www.lions-leineweber.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 403",
       "vorschlagUrl": null
     },
     {
@@ -4020,15 +3694,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "braunschweig-dankwarderode",
-      "clubName": "Lions Club Braunschweig Dankwarderode",
-      "clubUrl": "https://www.lionsclub-dankwarderode.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 403",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "braunschweig-eulenspiegel",
       "clubName": "Lions Club Braunschweig-Eulenspiegel",
       "clubUrl": "https://www.lionsclub-eulenspiegel.de",
@@ -4089,24 +3754,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "bremen-unterweser",
-      "clubName": "Lions Club Bremen-Unterweser",
-      "clubUrl": "https://www.lionsclub-bremen-unterweser.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 503",
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "bremen-wuemme",
-      "clubName": "Lions Club Bremen-Wümme",
-      "clubUrl": "https://www.bremen-wuemme.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.bremen-wuemme.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.bremen-wuemme.lions.de', port=443): Failed to resolve 'www.bremen-wuemme.lions.de' ([Errno -2] Name or service not known)\"))",
       "vorschlagUrl": null
     },
     {
@@ -4182,15 +3829,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "burgdorf-isernhagen",
-      "clubName": "Lions Club Burgdorf-Isernhagen",
-      "clubUrl": "https://www.burgdorf-isernhagen.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.burgdorf-isernhagen.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.burgdorf-isernhagen.lions.de', port=443): Failed to resolve 'www.burgdorf-isernhagen.lions.de' ([Errno -2] Name or service not known)\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "butzbach",
       "clubName": "Lions Club Butzbach",
       "clubUrl": "https://www.Lions-butzbach.de",
@@ -4215,15 +3853,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "buende",
-      "clubName": "Lions Club Bünde",
-      "clubUrl": "https://www.buende.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.buende.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.buende.lions.de', port=443): Failed to resolve 'www.buende.lions.de' ([Errno -2] Name or service not known)\"))",
       "vorschlagUrl": null
     },
     {
@@ -4266,9 +3895,9 @@
       "slug": "chemnitz-rabenstein",
       "clubName": "Lions Club Chemnitz Rabenstein",
       "clubUrl": "https://www.lions-rabenstein.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-rabenstein.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lions-rabenstein.de', port=443): Failed to resolve 'www.lions-rabenstein.de' ([Errno -2] Name or service not known)\"))",
+      "status": "ok",
+      "httpStatus": 200,
+      "error": null,
       "vorschlagUrl": null
     },
     {
@@ -4497,15 +4126,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "dillenburg",
-      "clubName": "Lions Club Dillenburg",
-      "clubUrl": "https://www.lions-dillenburg.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "dillenburg-oranien",
       "clubName": "Lions Club Dillenburg-Oranien",
       "clubUrl": "https://www.lions-club-dillenburg-oranien.de",
@@ -4578,15 +4198,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "dorsten-wulfen",
-      "clubName": "Lions Club Dorsten-Wulfen",
-      "clubUrl": "https://www.lions-dorsten-wulfen.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 404",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "dortmund",
       "clubName": "Lions Club Dortmund",
       "clubUrl": "https://dortmund.lions.de",
@@ -4617,10 +4228,10 @@
       "slug": "dortmund-hanse",
       "clubName": "Lions Club Dortmund-Hanse",
       "clubUrl": "https://www.lions-dortmund-hanse.de",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null,
-      "vorschlagUrl": null
+      "status": "tot",
+      "httpStatus": null,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.lions-dortmund-hanse.de', port=443): Read timed out. (read timeout=8)",
+      "vorschlagUrl": "https://dortmund-hanse.lions.de"
     },
     {
       "slug": "dortmund-phoenix",
@@ -4629,15 +4240,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "dortmund-reinoldus",
-      "clubName": "Lions Club Dortmund-Reinoldus",
-      "clubUrl": "https://lions-dortmund-reinoldus.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 403",
       "vorschlagUrl": null
     },
     {
@@ -4803,15 +4405,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "dueren",
-      "clubName": "Lions Club Düren",
-      "clubUrl": "https://www.dueren.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.dueren.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.dueren.lions.de', port=443): Failed to resolve 'www.dueren.lions.de' ([Errno -2] Name or service not known)\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "dueren-rurstadt",
       "clubName": "Lions Club Düren-Rurstadt",
       "clubUrl": "https://www.lcdr.de",
@@ -4950,9 +4543,9 @@
       "slug": "duesseldorf-schloss-benrath",
       "clubName": "Lions Club Düsseldorf-Schloß Benrath",
       "clubUrl": "https://www.lc-benrath.de",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null,
+      "status": "tot",
+      "httpStatus": null,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.lc-benrath.de', port=443): Read timed out. (read timeout=8)",
       "vorschlagUrl": null
     },
     {
@@ -5127,15 +4720,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "essen-sententia",
-      "clubName": "Lions Club Essen Sententia",
-      "clubUrl": "https://www.essen-sententia.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.essen-sententia.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.essen-sententia.lions.de', port=443): Failed to resolve 'www.essen-sententia.lions.de' ([Errno -2] Name or service not known)\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "essen-assindia",
       "clubName": "Lions Club Essen-Assindia",
       "clubUrl": "https://essen-assindia.lions.de",
@@ -5178,15 +4762,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "essen-stadtwald",
-      "clubName": "Lions Club Essen-Stadtwald",
-      "clubUrl": "https://www.lions-stadtwald.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 403",
       "vorschlagUrl": null
     },
     {
@@ -5262,15 +4837,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "flensburg-schiffbruecke",
-      "clubName": "Lions Club Flensburg-Schiffbrücke",
-      "clubUrl": "http://www.flensburg-schiffbruecke.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPConnectionPool(host='www.flensburg-schiffbruecke.lions.de', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='www.flensburg-schiffbruecke.lions.de', port=80): Failed to resolve 'www.flensburg-schiffbruecke.lions.de' ([Errno -2] Name or service not known)\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "floeha-augustusburg",
       "clubName": "Lions Club Flöha/Augustusburg",
       "clubUrl": "https://www.lions-floeha-augustusburg.de",
@@ -5322,15 +4888,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "frankfurt-eschenheimer-turm",
-      "clubName": "Lions Club Frankfurt-Eschenheimer Turm",
-      "clubUrl": "https://www.eschenheimer-turm.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.eschenheimer-turm.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.eschenheimer-turm.de', port=443): Failed to resolve 'www.eschenheimer-turm.de' ([Errno -2] Name or service not known)\"))",
       "vorschlagUrl": null
     },
     {
@@ -5403,15 +4960,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "freital",
-      "clubName": "Lions Club Freital",
-      "clubUrl": "https://www.lc-freital.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
       "vorschlagUrl": null
     },
     {
@@ -5568,15 +5116,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "goslar-unitas-mundi",
-      "clubName": "Lions Club Goslar Unitas Mundi",
-      "clubUrl": "https://www.unitas-mundi.org",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "goslar-kaiserpfalz",
       "clubName": "Lions Club Goslar-Kaiserpfalz",
       "clubUrl": "https://www.lions-kaiserpfalz.de",
@@ -5628,15 +5167,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "greiz",
-      "clubName": "Lions Club Greiz",
-      "clubUrl": "https://www.lionsclub-greiz.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
       "vorschlagUrl": null
     },
     {
@@ -5778,9 +5308,9 @@
       "slug": "hagen-asteria",
       "clubName": "Lions Club Hagen-Asteria",
       "clubUrl": "https://www.lions-hagen-asteria.de",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null,
+      "status": "tot",
+      "httpStatus": null,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.lions-hagen-asteria.de', port=443): Read timed out. (read timeout=8)",
       "vorschlagUrl": null
     },
     {
@@ -5877,9 +5407,9 @@
       "slug": "hamburg-fontenay-waterkant",
       "clubName": "Lions Club Hamburg Fontenay Waterkant",
       "clubUrl": "https://lions-hamburg-waterkant.blogspot.com",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null,
+      "status": "tot",
+      "httpStatus": null,
+      "error": "HTTP 429",
       "vorschlagUrl": null
     },
     {
@@ -6063,15 +5593,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "hanau",
-      "clubName": "Lions Club Hanau",
-      "clubUrl": "https://www.lions-hanau.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.lions-hanau.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lions-hanau.de', port=443): Failed to resolve 'www.lions-hanau.de' ([Errno -2] Name or service not known)\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "hanau-am-limes",
       "clubName": "Lions Club Hanau am Limes",
       "clubUrl": "https://hanau-am-limes.lions.de",
@@ -6084,9 +5605,9 @@
       "slug": "hanau-schloss-philippsruhe",
       "clubName": "Lions Club Hanau-Schloss Philippsruhe",
       "clubUrl": "http://www.lionsclub-hanau-schloss-philippsruhe.de",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null,
+      "status": "tot",
+      "httpStatus": null,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='lions-schloss-philippsruhe.de', port=443): Read timed out. (read timeout=8)",
       "vorschlagUrl": null
     },
     {
@@ -6207,15 +5728,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "hattersheim-kriftel",
-      "clubName": "Lions Club Hattersheim-Kriftel",
-      "clubUrl": "https://www.hattersheim-kriftel.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.hattersheim-kriftel.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.hattersheim-kriftel.lions.de', port=443): Failed to resolve 'www.hattersheim-kriftel.lions.de' ([Errno -2] Name or service not known)\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "hattingen-ruhr",
       "clubName": "Lions Club Hattingen-Ruhr",
       "clubUrl": "https://hattingen-ruhr.lions.de",
@@ -6294,15 +5806,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "herford-radewiga",
-      "clubName": "Lions Club Herford-Radewiga",
-      "clubUrl": "https://www.herford-radewiga.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.herford-radewiga.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.herford-radewiga.lions.de', port=443): Failed to resolve 'www.herford-radewiga.lions.de' ([Errno -2] Name or service not known)\"))",
       "vorschlagUrl": null
     },
     {
@@ -6420,15 +5923,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "hofheim-rhein-main",
-      "clubName": "Lions Club Hofheim Rhein-Main",
-      "clubUrl": "https://www.lionsclub-hofheim-rhein-main.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 403",
       "vorschlagUrl": null
     },
     {
@@ -6828,15 +6322,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "krefeld-niederrhein",
-      "clubName": "Lions Club Krefeld-Niederrhein",
-      "clubUrl": "https://www.krefeld-niederrhein.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.krefeld-niederrhein.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.krefeld-niederrhein.lions.de', port=443): Failed to resolve 'www.krefeld-niederrhein.lions.de' ([Errno -2] Name or service not known)\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "kreuzau-rureifel",
       "clubName": "Lions Club Kreuzau-Rureifel",
       "clubUrl": "https://kreuzau-rureifel.lions.de",
@@ -6887,7 +6372,7 @@
       "clubUrl": "http://www.lc-claudia-ara.de",
       "status": "tot",
       "httpStatus": null,
-      "error": "ConnectTimeout: HTTPConnectionPool(host='www.lc-claudia-ara.de', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.lc-claudia-ara.de', port=80) at 0x7bec803c51f0>, 'Connection to www.lc-claudia-ara.de timed out. (connect timeout=8)'))",
+      "error": "ConnectTimeout: HTTPConnectionPool(host='www.lc-claudia-ara.de', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.lc-claudia-ara.de', port=80) at 0x7feddc579700>, 'Connection to www.lc-claudia-ara.de timed out. (connect timeout=8)'))",
       "vorschlagUrl": "https://koeln-claudia-ara.lions.de"
     },
     {
@@ -6903,10 +6388,10 @@
       "slug": "koeln-hanse",
       "clubName": "Lions Club Köln-Hanse",
       "clubUrl": "https://www.lions.koeln",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null,
-      "vorschlagUrl": null
+      "status": "tot",
+      "httpStatus": null,
+      "error": "SSL-Fallback: SSLError",
+      "vorschlagUrl": "https://koeln-hanse.lions.de"
     },
     {
       "slug": "koeln-lindenthal",
@@ -6942,15 +6427,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "koeln-vitellius",
-      "clubName": "Lions Club Köln-Vitellius",
-      "clubUrl": "https://www.Koeln-Vitellius.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
       "vorschlagUrl": null
     },
     {
@@ -7071,15 +6547,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "langeoog",
-      "clubName": "Lions Club Langeoog",
-      "clubUrl": "https://www.lions-club-langeoog.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "langeoog-graefin-anna",
       "clubName": "Lions Club Langeoog Gräfin Anna",
       "clubUrl": "https://langeoog-graefin-anna.lions.de",
@@ -7152,15 +6619,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "leipzig-leipziger-ring",
-      "clubName": "Lions Club Leipzig-Leipziger Ring",
-      "clubUrl": "http://www.lions-leipziger-ring.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPConnectionPool(host='www.lions-leipziger-ring.de', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='www.lions-leipziger-ring.de', port=80): Failed to resolve 'www.lions-leipziger-ring.de' ([Errno -2] Name or service not known)\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "leipzig-saxonia",
       "clubName": "Lions Club Leipzig-Saxonia",
       "clubUrl": "https://lions-leipzig-saxonia.de",
@@ -7206,30 +6664,12 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "leverkusen-rhenania",
-      "clubName": "Lions Club Leverkusen-Rhenania",
-      "clubUrl": "https://www.lc-rhenania.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: ConnectionError",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "lilienthal",
       "clubName": "Lions Club Lilienthal",
       "clubUrl": "https://www.Lionsclub-Lilienthal.de",
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "limbach-oberfrohna-johann-esche",
-      "clubName": "Lions Club Limbach-Oberfrohna Johann Esche",
-      "clubUrl": "https://www.lions-johannesche.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 503",
       "vorschlagUrl": null
     },
     {
@@ -7377,15 +6817,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "luebeck-trave",
-      "clubName": "Lions Club Lübeck-Trave",
-      "clubUrl": "https://www.lionsclub-luebeck-trave.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "luebecker-bucht",
       "clubName": "Lions Club Lübecker Bucht",
       "clubUrl": "https://www.lionsclub-luebeckerbucht.de",
@@ -7434,18 +6865,9 @@
       "slug": "lueneburg",
       "clubName": "Lions Club Lüneburg",
       "clubUrl": "https://www.lionsclub-lueneburg.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.lionsclub-lueneburg.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lionsclub-lueneburg.de', port=443): Failed to resolve 'www.lionsclub-lueneburg.de' ([Errno -3] Temporary failure in name resolution)\"))",
-      "vorschlagUrl": "https://lueneburg.lions.de"
-    },
-    {
-      "slug": "lueneburg-ilmenau",
-      "clubName": "Lions Club Lüneburg-Ilmenau",
-      "clubUrl": "https://www.lionsclub-lueneburg-ilmenau.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
+      "status": "ok",
+      "httpStatus": 200,
+      "error": null,
       "vorschlagUrl": null
     },
     {
@@ -7455,15 +6877,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "ms-deutschland",
-      "clubName": "Lions Club MS Deutschland",
-      "clubUrl": "https://www.lc-ms-deutschland.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.lc-ms-deutschland.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lc-ms-deutschland.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "vorschlagUrl": null
     },
     {
@@ -7536,15 +6949,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "mainz-schoenborn",
-      "clubName": "Lions Club Mainz-Schönborn",
-      "clubUrl": "https://http.//www.lc-mainz-schoenborn.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='http.', port=443): Max retries exceeded with url: //www.lc-mainz-schoenborn.de (Caused by NameResolutionError(\"HTTPSConnection(host='http', port=443): Failed to resolve 'http' ([Errno -3] Temporary failure in name resolution)\"))",
       "vorschlagUrl": null
     },
     {
@@ -7884,9 +7288,9 @@
       "slug": "mueritz",
       "clubName": "Lions Club Müritz",
       "clubUrl": "https://www.lions-mueritz.de",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null,
+      "status": "tot",
+      "httpStatus": null,
+      "error": "HTTP 500",
       "vorschlagUrl": null
     },
     {
@@ -7965,9 +7369,9 @@
       "slug": "neunkirchen-seelscheid",
       "clubName": "Lions Club Neunkirchen-Seelscheid",
       "clubUrl": "https://www.lions-club-neunkirchen-seelscheid.de",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null,
+      "status": "tot",
+      "httpStatus": null,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.lions-club-neunkirchen-seelscheid.de', port=443): Read timed out. (read timeout=8)",
       "vorschlagUrl": null
     },
     {
@@ -8172,18 +7576,9 @@
       "slug": "oberharz",
       "clubName": "Lions Club Oberharz",
       "clubUrl": "https://www.lions-club-oberharz.de",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "oberhausen",
-      "clubName": "Lions Club Oberhausen",
-      "clubUrl": "https://www.oberhausen.lions.de",
       "status": "tot",
       "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.oberhausen.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.oberhausen.lions.de', port=443): Failed to resolve 'www.oberhausen.lions.de' ([Errno -2] Name or service not known)\"))",
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.lions-club-oberharz.de', port=443): Read timed out. (read timeout=8)",
       "vorschlagUrl": null
     },
     {
@@ -8265,15 +7660,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "oldenburg-willa-thorade",
-      "clubName": "Lions Club Oldenburg Willa Thorade",
-      "clubUrl": "https://www.lc-oldenburg-willathorade.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.lc-oldenburg-willathorade.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lc-oldenburg-willathorade.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "vorschlagUrl": null
     },
     {
@@ -8460,9 +7846,9 @@
       "slug": "peine",
       "clubName": "Lions Club Peine",
       "clubUrl": "http://www.lions-club-peine.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectTimeout: HTTPConnectionPool(host='www.lions-club-peine.de', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.lions-club-peine.de', port=80) at 0x7bec80165c40>, 'Connection to www.lions-club-peine.de timed out. (connect timeout=8)'))",
+      "status": "ok",
+      "httpStatus": 200,
+      "error": null,
       "vorschlagUrl": null
     },
     {
@@ -8547,15 +7933,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "querfurt",
-      "clubName": "Lions Club Querfurt",
-      "clubUrl": "https://www.Lionsclub-Querfurt.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.lionsclub-querfurt.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.lionsclub-querfurt.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "quickborn",
       "clubName": "Lions Club Quickborn",
       "clubUrl": "https://quickborn.lions.de",
@@ -8595,10 +7972,10 @@
       "slug": "ratingen",
       "clubName": "Lions Club Ratingen",
       "clubUrl": "http://www.lions-club-ratingen.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ReadTimeout: HTTPConnectionPool(host='www.lions-club-ratingen.de', port=80): Read timed out. (read timeout=8)",
-      "vorschlagUrl": "https://ratingen.lions.de"
+      "status": "ok",
+      "httpStatus": 200,
+      "error": null,
+      "vorschlagUrl": null
     },
     {
       "slug": "ratingen-ratinger-tor",
@@ -8745,15 +8122,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "rimbach-weschnitztal",
-      "clubName": "Lions Club Rimbach-Weschnitztal",
-      "clubUrl": "https://www.lionsclub-rimbach-weschnitztal.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 403",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "ritterhude",
       "clubName": "Lions Club Ritterhude",
       "clubUrl": "https://www.lions-ritterhude.de",
@@ -8826,15 +8194,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "saarbruecken-st-johann",
-      "clubName": "Lions Club Saarbrücken-St. Johann",
-      "clubUrl": "https://www.lions-saarbruecken.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "saarburg",
       "clubName": "Lions Club Saarburg",
       "clubUrl": "https://www.Lionsclub-Saarburg.de",
@@ -8894,7 +8253,7 @@
       "clubUrl": "https://www.lions-sangerhausen.de",
       "status": "tot",
       "httpStatus": null,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.lions-sangerhausen.de', port=443): Read timed out. (read timeout=8)",
+      "error": "ReadTimeout: HTTPSConnectionPool(host='lions-sangerhausen.de', port=443): Read timed out. (read timeout=8)",
       "vorschlagUrl": null
     },
     {
@@ -8940,15 +8299,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "schwerin",
-      "clubName": "Lions Club Schwerin",
-      "clubUrl": "https://www.lions-schwerin.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 403",
       "vorschlagUrl": null
     },
     {
@@ -9003,15 +8353,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "seesen-osterode-roswitha-von-gandersheim",
-      "clubName": "Lions Club Seesen-Osterode Roswitha von Gandersheim",
-      "clubUrl": "https://www.seesen-osterode-roswitha-von-gandersheim.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.seesen-osterode-roswitha-von-gandersheim.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.seesen-osterode-roswitha-von-gandersheim.lions.de', port=443): Failed to resolve 'www.seesen-osterode-roswitha-von-gandersheim.lions.de' ([Errno -2] Name or service not known)\"))",
       "vorschlagUrl": null
     },
     {
@@ -9240,15 +8581,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "stormarn",
-      "clubName": "Lions Club Stormarn",
-      "clubUrl": "https://www.stormarn.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.stormarn.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.stormarn.lions.de', port=443): Failed to resolve 'www.stormarn.lions.de' ([Errno -2] Name or service not known)\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "strausberg",
       "clubName": "Lions Club Strausberg",
       "clubUrl": "https://www.lionsclub-strausberg.de",
@@ -9273,15 +8605,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "sulzbach-am-taunus",
-      "clubName": "Lions Club Sulzbach am Taunus",
-      "clubUrl": "https://www.lions-club-sulzbach.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
       "vorschlagUrl": null
     },
     {
@@ -9411,15 +8734,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "vallendar",
-      "clubName": "Lions Club Vallendar",
-      "clubUrl": "https://www.lions-vallendar.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "vallendar-whu",
       "clubName": "Lions Club Vallendar WHU",
       "clubUrl": "https://www.lionsclub-vallendar-whu.de",
@@ -9447,15 +8761,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "verl",
-      "clubName": "Lions Club Verl",
-      "clubUrl": "https://www.lc-verl.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.lc-verl.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lc-verl.de', port=443): Failed to resolve 'www.lc-verl.de' ([Errno -5] No address associated with hostname)\"))",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "visselhoevede",
       "clubName": "Lions Club Visselhövede",
       "clubUrl": "https://www.vissel-lions.de",
@@ -9480,15 +8785,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "voreifel",
-      "clubName": "Lions Club Voreifel",
-      "clubUrl": "https://www.voreifel.lions.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.voreifel.lions.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.voreifel.lions.de', port=443): Failed to resolve 'www.voreifel.lions.de' ([Errno -2] Name or service not known)\"))",
       "vorschlagUrl": null
     },
     {
@@ -9528,15 +8824,6 @@
       "vorschlagUrl": null
     },
     {
-      "slug": "wandlitz-barnimerland",
-      "clubName": "Lions Club Wandlitz-Barnimerland",
-      "clubUrl": "https://www.lionsclub-wandlitz.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 403",
-      "vorschlagUrl": null
-    },
-    {
       "slug": "wanne-eickel",
       "clubName": "Lions Club Wanne-Eickel",
       "clubUrl": "https://www.lc-wanne-eickel.de",
@@ -9552,15 +8839,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "warendorf",
-      "clubName": "Lions Club Warendorf",
-      "clubUrl": "https://www.lions-warendorf.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "SSL-Fallback: SSLError",
       "vorschlagUrl": null
     },
     {
@@ -9990,9 +9268,9 @@
       "slug": "wuppertal-schwebebahn",
       "clubName": "Lions Club Wuppertal Schwebebahn",
       "clubUrl": "https://www.lions-club-wuppertal-schwebebahn.de",
-      "status": "ok",
-      "httpStatus": 200,
-      "error": null,
+      "status": "tot",
+      "httpStatus": null,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.lions-club-wuppertal-schwebebahn.de', port=443): Read timed out. (read timeout=8)",
       "vorschlagUrl": null
     },
     {
@@ -10038,15 +9316,6 @@
       "status": "ok",
       "httpStatus": 200,
       "error": null,
-      "vorschlagUrl": null
-    },
-    {
-      "slug": "zetel-friesische-wehde",
-      "clubName": "Lions Club Zetel-Friesische Wehde",
-      "clubUrl": "https://www.lions-zetel.de",
-      "status": "tot",
-      "httpStatus": null,
-      "error": "HTTP 403",
       "vorschlagUrl": null
     },
     {

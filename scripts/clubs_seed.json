@@ -3611,7 +3611,7 @@
       "districtName": "Süd-Nord",
       "clubUrl": "https://www.lc-ka-fidelitas.de",
       "sourceType": "club_website",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -3646,7 +3646,8 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (clubId Süd-Nord)."
+      "notesInternal": "Aus Clubfinder ermittelt (clubId Süd-Nord).",
+      "totLaeufe": 1
     },
     {
       "slug": "karlsruhe-faecher",
@@ -5369,7 +5370,7 @@
       "districtName": "Süd-Mitte",
       "clubUrl": "https://www.lions-ostalb-ipf.de",
       "sourceType": "club_website",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -5407,7 +5408,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (clubId Süd-Mitte).",
-      "totLaeufe": 1
+      "totLaeufe": 0
     },
     {
       "slug": "pforzheim-2",
@@ -6034,7 +6035,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (clubId Süd-Mitte).",
-      "totLaeufe": 2
+      "totLaeufe": 3
     },
     {
       "slug": "stockach",
@@ -8896,7 +8897,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (clubId Bayern-Süd).",
-      "totLaeufe": 1
+      "totLaeufe": 2
     },
     {
       "slug": "coburg",
@@ -11155,7 +11156,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (clubId Bayern-Nord).",
-      "totLaeufe": 2
+      "totLaeufe": 3
     },
     {
       "slug": "kronach-festung-rosenberg",
@@ -11977,7 +11978,7 @@
       "districtName": "Bayern-Süd",
       "clubUrl": "https://www.instagram.com/lionsclubmuenchenbergblick?igsh=dDEzdWM3dnhzZmJ4",
       "sourceType": "club_website",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -12017,7 +12018,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (clubId Bayern-Süd).",
-      "totLaeufe": 1
+      "totLaeufe": 0
     },
     {
       "slug": "muenchen-muenchner-kindl",
@@ -15526,7 +15527,7 @@
       "districtName": "Bayern-Nord",
       "clubUrl": "https://www.lions-zirndorf.de",
       "sourceType": "club_website",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -15565,7 +15566,8 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (clubId Bayern-Nord)."
+      "notesInternal": "Aus Clubfinder ermittelt (clubId Bayern-Nord).",
+      "totLaeufe": 1
     },
     {
       "slug": "zirndorf-franconia",
@@ -18114,7 +18116,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Rheinland-Süd).",
-      "totLaeufe": 1
+      "totLaeufe": 2
     },
     {
       "slug": "bensberg-schloss",
@@ -21703,7 +21705,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Niedersachsen-Bremen).",
-      "totLaeufe": 1
+      "totLaeufe": 2
     },
     {
       "slug": "bremerhaven-seute-deern",
@@ -22401,7 +22403,7 @@
       "districtName": "Ost-Süd",
       "clubUrl": "https://www.lions-rabenstein.de",
       "sourceType": "club_website",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -22437,7 +22439,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Ost-Süd).",
-      "totLaeufe": 2
+      "totLaeufe": 0
     },
     {
       "slug": "chemnitz-richard-hartmann",
@@ -24274,7 +24276,7 @@
       "districtName": "Westfalen-Ruhr",
       "clubUrl": "https://www.lions-dortmund-hanse.de",
       "sourceType": "club_website",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -24310,7 +24312,8 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Westfalen-Ruhr)."
+      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Westfalen-Ruhr).",
+      "totLaeufe": 1
     },
     {
       "slug": "dortmund-phoenix",
@@ -26041,7 +26044,7 @@
       "districtName": "Rheinland-Nord",
       "clubUrl": "https://www.lc-benrath.de",
       "sourceType": "club_website",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -26078,7 +26081,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Rheinland-Nord).",
-      "totLaeufe": 0
+      "totLaeufe": 1
     },
     {
       "slug": "eckernfoerde",
@@ -26507,7 +26510,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Westfalen-Ruhr).",
-      "totLaeufe": 2
+      "totLaeufe": 3
     },
     {
       "slug": "ennepe-ruhr-audacia",
@@ -28329,7 +28332,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Mitte-Nord).",
-      "totLaeufe": 2
+      "totLaeufe": 3
     },
     {
       "slug": "frankfurt-roemer",
@@ -30458,7 +30461,7 @@
       "districtName": "Westfalen-Ruhr",
       "clubUrl": "https://www.lions-hagen-asteria.de",
       "sourceType": "club_website",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -30494,7 +30497,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Westfalen-Ruhr).",
-      "totLaeufe": 0
+      "totLaeufe": 1
     },
     {
       "slug": "hagen-harkort",
@@ -30975,7 +30978,7 @@
       "districtName": "Nord",
       "clubUrl": "https://lions-hamburg-waterkant.blogspot.com",
       "sourceType": "club_website",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -31010,7 +31013,8 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Nord)."
+      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Nord).",
+      "totLaeufe": 1
     },
     {
       "slug": "hamburg-alster",
@@ -32090,7 +32094,7 @@
       "districtName": "Mitte-Nord",
       "clubUrl": "http://www.lionsclub-hanau-schloss-philippsruhe.de",
       "sourceType": "club_website",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -32126,7 +32130,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Mitte-Nord).",
-      "totLaeufe": 0
+      "totLaeufe": 1
     },
     {
       "slug": "hann-muenden",
@@ -35191,7 +35195,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Mitte-Nord).",
-      "totLaeufe": 1
+      "totLaeufe": 2
     },
     {
       "slug": "kassel-herkules",
@@ -36379,7 +36383,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Rheinland-Süd).",
-      "totLaeufe": 2
+      "totLaeufe": 3
     },
     {
       "slug": "koeln-colonia",
@@ -36436,7 +36440,7 @@
       "districtName": "Rheinland-Süd",
       "clubUrl": "https://www.lions.koeln",
       "sourceType": "club_website",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -36471,7 +36475,8 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Rheinland-Süd)."
+      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Rheinland-Süd).",
+      "totLaeufe": 1
     },
     {
       "slug": "koeln-lindenthal",
@@ -39267,7 +39272,7 @@
       "districtName": "Nord",
       "clubUrl": "https://www.lionsclub-lueneburg.de",
       "sourceType": "club_website",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -39307,7 +39312,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Nord).",
-      "totLaeufe": 1
+      "totLaeufe": 0
     },
     {
       "slug": "lueneburg-ilmenau",
@@ -41624,7 +41629,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Westfalen-Lippe).",
-      "totLaeufe": 1
+      "totLaeufe": 2
     },
     {
       "slug": "muensterland-graf-arnold",
@@ -41681,7 +41686,7 @@
       "districtName": "Ost-Nord",
       "clubUrl": "https://www.lions-mueritz.de",
       "sourceType": "club_website",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -41717,7 +41722,8 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Ost-Nord)."
+      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Ost-Nord).",
+      "totLaeufe": 1
     },
     {
       "slug": "muerlenbach-bertrada",
@@ -42114,7 +42120,7 @@
       "districtName": "Rheinland-Süd",
       "clubUrl": "https://www.lions-club-neunkirchen-seelscheid.de",
       "sourceType": "club_website",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -42150,7 +42156,8 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Rheinland-Süd)."
+      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Rheinland-Süd).",
+      "totLaeufe": 1
     },
     {
       "slug": "neuruppin",
@@ -43231,7 +43238,7 @@
       "districtName": "Niedersachsen-Hannover",
       "clubUrl": "https://www.lions-club-oberharz.de",
       "sourceType": "club_website",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -43271,7 +43278,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Niedersachsen-Hannover).",
-      "totLaeufe": 0
+      "totLaeufe": 1
     },
     {
       "slug": "oberhausen",
@@ -44781,7 +44788,7 @@
       "districtName": "Niedersachsen-Hannover",
       "clubUrl": "http://www.lions-club-peine.de",
       "sourceType": "club_website",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -44817,7 +44824,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Niedersachsen-Hannover).",
-      "totLaeufe": 1
+      "totLaeufe": 0
     },
     {
       "slug": "pirmasens",
@@ -45496,7 +45503,7 @@
       "districtName": "Rheinland-Nord",
       "clubUrl": "http://www.lions-club-ratingen.de",
       "sourceType": "club_website",
-      "urlStatus": "tot",
+      "urlStatus": "verified",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -45533,7 +45540,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Rheinland-Nord).",
-      "totLaeufe": 3
+      "totLaeufe": 0
     },
     {
       "slug": "ratingen-ratinger-tor",
@@ -47107,7 +47114,7 @@
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
       "notesInternal": "Aus Clubfinder ermittelt (Distrikt Ost-Mitte).",
-      "totLaeufe": 1
+      "totLaeufe": 2
     },
     {
       "slug": "scheessel",
@@ -52982,7 +52989,7 @@
       "districtName": "Westfalen-Ruhr",
       "clubUrl": "https://www.lions-club-wuppertal-schwebebahn.de",
       "sourceType": "club_website",
-      "urlStatus": "verified",
+      "urlStatus": "tot",
       "enabled": true,
       "priority": 3,
       "scanDepth": 1,
@@ -53021,7 +53028,8 @@
       "confidenceBase": 0.4,
       "reviewStatus": "auto_discovered",
       "lastSeedReview": "2026-07-24",
-      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Westfalen-Ruhr)."
+      "notesInternal": "Aus Clubfinder ermittelt (Distrikt Westfalen-Ruhr).",
+      "totLaeufe": 1
     },
     {
       "slug": "wuppertal-bergisch-land",
